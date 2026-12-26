@@ -7,6 +7,7 @@
 <style>
 :root{font-family:Inter,system-ui,-apple-system,sans-serif;color:#eeeef5;background:#0b0c12;--accent:#b4a1ff;--line:#ffffff16;--muted:#a0a4b8;--surface:#141620}*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button{cursor:pointer;color:inherit;background:#242735;border:1px solid var(--line);border-radius:10px;padding:11px 15px;transition:background .15s,transform .15s}button:hover{background:#32364a}button:active{transform:translateY(1px)}button:disabled{opacity:.42;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #b4a1ff;outline-offset:3px}.primary{background:#b4a1ff;color:#171125;font-weight:750}.primary:hover{background:#cbbdff}.danger{color:#ffabb6}input,select{width:100%;min-width:0;background:#0d0f18;color:#eeeef5;border:1px solid #ffffff24;border-radius:9px;padding:11px}input[type=checkbox]{width:auto}label{display:grid;gap:7px;font-size:12px;color:#b9bdce}h1,h2,h3,p{margin:0}h1{font-size:23px;letter-spacing:-.8px}h2{font-size:18px}h3{font-size:14px}small,.muted{color:var(--muted);font-size:12px;line-height:1.6}header{border-bottom:1px solid var(--line);background:#10121bee;padding:22px max(24px,calc((100vw - 1400px)/2));display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px}.logo{display:grid;place-items:center;width:40px;height:40px;background:#b4a1ff;color:#201535;border-radius:12px;font-size:25px;font-weight:900}main{max-width:1450px;margin:auto;padding:28px;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(310px,1fr);gap:24px}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.stack{display:grid;gap:20px;align-content:start}.box{border:1px solid var(--line);border-radius:18px;background:linear-gradient(140deg,#181b27ee,#11131dee);padding:22px}.toolbar{margin:20px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{position:relative;padding:18px;border:1px solid var(--line);border-radius:14px;background:#11141e;overflow:hidden}.card.selected{border-color:#b4a1ff88;background:linear-gradient(135deg,#242039,#141722)}.card-head{display:flex;gap:10px;align-items:center}.emoji{font-size:27px}.counter-name{overflow-wrap:anywhere;flex:1;font-weight:650}.value{font-size:48px;line-height:1.2;font-weight:750;letter-spacing:-2px;font-variant-numeric:tabular-nums;margin:14px 0}.count-controls{display:flex;gap:8px}.count-controls .primary{flex:1}.card small{display:block;margin-top:8px}.tag{border:1px solid var(--line);padding:5px 9px;border-radius:100px;font-size:11px;color:#c2c6d6}.status{font-size:12px;color:#b9bdce}.status::before{content:'●';color:#8f95ab;margin-right:6px}.status.online::before{color:#6be0b3}.preview{position:relative;min-height:240px;display:grid;place-items:center;overflow:hidden;background-color:#080a10;background-image:linear-gradient(45deg,#ffffff04 25%,transparent 25%,transparent 75%,#ffffff04 75%),linear-gradient(45deg,#ffffff04 25%,transparent 25%,transparent 75%,#ffffff04 75%);background-size:24px 24px;background-position:0 0,12px 12px;border:1px solid var(--line);border-radius:13px;margin:17px 0;padding:16px}.overlay{--accent:#b4a1ff;--panel:linear-gradient(135deg,#241a3af5,#111522f5);width:min(100%,520px);border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);border-left:4px solid var(--accent);border-radius:16px;background:var(--panel);box-shadow:0 12px 36px #0007;padding:23px 26px;position:relative;opacity:1;transform:translateY(0);transition:opacity .28s,transform .28s;overflow:hidden;isolation:isolate}.overlay.cyan{--accent:#59dce9;--panel:linear-gradient(135deg,#102e37f5,#101822f5)}.overlay.amber{--accent:#ffd177;--panel:linear-gradient(135deg,#362915f5,#191711f5)}.overlay.minimal{--accent:#f1f1f5;--panel:#111217f5}.overlay.hidden{opacity:0;transform:translateY(18px) scale(.97);pointer-events:none}.obs-top{display:flex;align-items:center;gap:13px}.obs-name{font-size:clamp(16px,4vw,25px);font-weight:750;overflow-wrap:anywhere;flex:1;letter-spacing:-.5px}.obs-count{font-size:clamp(36px,8vw,64px);font-variant-numeric:tabular-nums;font-weight:800;line-height:1;color:#fff;text-shadow:0 2px 6px #0008}.obs-emoji{font-size:35px}.goal-line{display:flex;justify-content:space-between;margin:18px 0 8px;font-size:11px;color:#d4d7e4}.track{height:5px;background:#ffffff16;border-radius:8px;overflow:hidden}.fill{height:100%;background:var(--accent);width:0;transition:width .25s}.cooldown{margin-top:13px;min-height:18px;font-size:11px;color:#c4c6d4;display:flex;justify-content:space-between;gap:8px}.cool-track{height:2px;background:#ffffff0b;margin-top:8px}.cool-fill{height:100%;background:var(--accent);transform-origin:left;transform:scaleX(0)}.hit{animation:impact .35s ease-out}.enter{animation:enter .35s ease-out}.particle{position:absolute;width:6px;height:9px;left:50%;top:45%;background:var(--accent);pointer-events:none;animation:confetti .85s ease-out forwards}.float{position:absolute;right:24px;top:12px;font-weight:800;color:var(--accent);animation:float .8s forwards;pointer-events:none}@keyframes impact{40%{transform:scale(1.035)}}@keyframes enter{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:translateX(0)}}@keyframes float{to{opacity:0;transform:translateY(-22px)}}@keyframes confetti{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}details{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}summary{cursor:pointer;font-size:13px;font-weight:650;margin-bottom:14px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{grid-column:1/-1}.history{list-style:none;padding:0;margin:16px 0 0;max-height:270px;overflow:auto}.history li{display:flex;gap:10px;align-items:center;padding:11px 0;border-top:1px solid var(--line);font-size:12px}.history time{color:var(--muted);font-variant-numeric:tabular-nums}.history .event{flex:1;overflow-wrap:anywhere}.history b{color:#b4a1ff}dialog{background:#161925;color:#eeeef5;border:1px solid #ffffff26;border-radius:18px;padding:25px;max-width:540px;width:calc(100% - 32px);max-height:90vh}dialog::backdrop{background:#0009;backdrop-filter:blur(4px)}dialog form{display:grid;gap:16px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#282337;border:1px solid #b4a1ff66;color:#fff;padding:13px 20px;border-radius:12px;z-index:20;max-width:90vw;font-size:13px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;color:#bfc7da;background:#090c13;padding:13px;border-radius:9px}.note{font-size:12px;color:#aeb5c9;line-height:1.65;margin-top:12px}.obs-mode{background:transparent!important;min-height:0}.obs-mode header,.obs-mode main{display:none}.obs-mode #obsRoot{display:block;padding:18px}.obs-mode #obsRoot .overlay{width:min(100%,560px)}#obsRoot{display:none}#obsControls{display:none}.obs-mode #obsControls{display:block;position:fixed;right:8px;bottom:8px;opacity:0}.obs-mode #obsControls:focus-visible,.obs-mode #obsControls:hover{opacity:1}.obs-mode.panel-open main{display:grid}.obs-mode.panel-open{background:#0b0c12!important}.obs-mode.panel-open #obsRoot{display:none}.obs-mode.panel-open #obsControls{opacity:1}.chroma{background:#00ff00!important}.dark-bg{background:#090b12!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:1000px){main{grid-template-columns:1fr}.side{grid-row:1}.preview{min-height:210px}}@media(max-width:520px){header{padding:18px}main{padding:14px;gap:14px}.box{padding:16px}.grid{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.full{grid-column:auto}.obs-count{font-size:46px}.overlay{padding:20px}.tag{display:none}h1{font-size:20px}.count-controls button{min-height:44px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.particle,.float{display:none}}
 .obs-mode #obsControls{display:none!important}.obs-mode.panel-open #obsControls{display:block!important;opacity:1;z-index:10}.obs-mode.panel-open main{height:100vh;overflow-y:auto;display:block;padding:14px 14px 70px}.obs-mode.panel-open .side{margin-top:20px}.obs-mode.panel-open .stack{gap:14px}.local-obs #preview{display:none}.obs-mode.panel-open .box{margin-bottom:14px}
+textarea{width:100%;min-height:90px;resize:vertical;background:#0d0f18;color:#eeeef5;border:1px solid #ffffff44;padding:10px;font:12px monospace}dialog{max-height:calc(100vh - 16px);overflow:auto}#confirmDialog p{margin:12px 0}#transferDialog .row{margin-top:12px}
 </style>
 </head>
 <body>
@@ -25,6 +26,8 @@
 </main>
 <div id="obsRoot"></div><button id="obsControls" aria-label="Abrir o cerrar panel de OBS">Panel · P</button>
 <dialog id="editor"><form id="editForm"><h2 id="editTitle">Editar contador</h2><div class="fields"><label class="full">Nombre<input id="counterName" required maxlength="80"></label><label>Emoji<input id="counterEmoji" maxlength="24"></label><label>Valor<input id="counterCount" type="number" min="0" max="999999999" required></label><label>Cooldown global (segundos)<input id="counterCooldown" type="number" min="0" max="3600" required></label><label>Meta (0 = sin meta)<input id="counterGoal" type="number" min="0" max="999999999" required></label><label class="full">Comando de Twitch<input id="counterCommand" placeholder="!muerte" maxlength="40" pattern="!?[A-Za-z0-9_áéíóúñÁÉÍÓÚÑ-]*"></label><label class="full">Atajo de este contador<input id="counterKey" readonly placeholder="Pulsa una combinación"></label></div><div class="row between"><button id="deleteCounter" type="button" class="danger">Eliminar</button><div class="row"><button id="cancelEdit" type="button">Cancelar</button><button class="primary" type="submit">Guardar</button></div></div></form></dialog>
+<dialog id="confirmDialog" aria-labelledby="confirmTitle"><h2 id="confirmTitle">Confirmar cambio</h2><p id="confirmMessage"></p><div class="row"><button id="confirmNo">Cancelar</button><button id="confirmYes" class="primary">Confirmar</button></div></dialog>
+<dialog id="transferDialog" aria-labelledby="transferTitle"><h2 id="transferTitle">Preset JSON</h2><p id="transferHelp" class="note"></p><textarea id="transferText" aria-label="Contenido del preset o resumen" spellcheck="false"></textarea><div class="row"><button id="transferCopy">Copiar texto</button><button id="transferDownload">Descargar JSON</button><button id="transferImport">Importar este JSON</button><button id="transferClose">Cerrar</button></div></dialog>
 <div id="toast" class="toast" role="status" hidden></div>
 <script>
 'use strict';
@@ -255,7 +258,13 @@ const number = (value,min,max,fallback=0) => Number.isFinite(Number(value)) ? Ma
 const text = (value,max=80) => typeof value === 'string' ? value.replace(/[\u0000-\u001f\u007f]/g,'').slice(0,max) : '';
 const validId = value => typeof value === 'string' && /^[A-Za-z0-9_-]{1,80}$/.test(value);
 const command = value => { const v=text(value,40).trim().toLowerCase(); return /^!?[\p{L}\p{N}_-]+$/u.test(v) ? '!'+v.replace(/^!/,'') : ''; };
-const keyCombo = value => typeof value === 'string' && /^(?:(?:Control|Alt|Shift|Meta)\+)*(?:Key[A-Z]|Digit[0-9]|Space|Minus|Equal|Arrow(?:Up|Down|Left|Right)|F(?:[1-9]|1[0-2])|Numpad[0-9]|BracketLeft|BracketRight|Backquote|Comma|Period|Slash|Semicolon|Quote|Backslash|Enter|Home|End|PageUp|PageDown)$/.test(value) ? value : '';
+const rawKeyCombo = value => typeof value === 'string' && /^(?:(?:Control|Alt|Shift|Meta)\+)*(?:Key[A-Z]|Digit[0-9]|Space|Minus|Equal|Arrow(?:Up|Down|Left|Right)|F(?:[1-9]|1[0-2])|Numpad[0-9]|BracketLeft|BracketRight|Backquote|Comma|Period|Slash|Semicolon|Quote|Backslash|Enter|Home|End|PageUp|PageDown)$/.test(value) ? value : '';
+const RECOVERY_KEY='Control+Alt+Shift+KeyP';
+function keyCombo(value){
+  if(!rawKeyCombo(value))return '';
+  const parts=value.split('+'),code=parts.pop();
+  return [...['Control','Alt','Shift','Meta'].filter(key=>parts.includes(key)),code].join('+');
+}
 function sanitize(raw) {
   if(!raw || !Array.isArray(raw.counters) || raw.counters.length>60) throw Error('El preset debe contener hasta 60 contadores.');
   const ids=new Set(),commands=new Set();
@@ -280,12 +289,58 @@ function sanitize(raw) {
 }
 let state=sanitize(initial),channel=null,cloud=null,cloudMode=false,cloudBusy=false,offset=0,editId=null,lastWidget='',lastEvent='',toastTimer=0,resetUntil=0,disposed=false;
 let saveFailure=false;
+let ticker=0,resetTimer=0;
 function toast(message){$('toast').textContent=message;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,5000);}
 function readLocal(){try{const value=localStorage.getItem(STATE_KEY);return value?sanitize(JSON.parse(value)):null;}catch{return null;}}
 state=readLocal()||state;
 function now(){return Date.now()+offset;}
 function persist(){try{localStorage.setItem(STATE_KEY,JSON.stringify(state));}catch{if(!saveFailure){saveFailure=true;toast('Almacenamiento no disponible. Exporta el preset para conservar la sesión.');}}}
 function applyState(next,broadcast=false){state=sanitize(next);persist();render();if(broadcast)channel?.postMessage({type:'state',state});}
+let confirmationResolve=null;
+function askConfirmation(message){
+  if(confirmationResolve)return Promise.resolve(false);
+  $('confirmMessage').textContent=message;
+  $('confirmDialog').showModal();
+  $('confirmNo').focus();
+  return new Promise(resolve=>{confirmationResolve=resolve;});
+}
+function finishConfirmation(accepted){
+  const resolve=confirmationResolve;confirmationResolve=null;
+  $('confirmDialog').close();resolve?.(accepted);
+}
+$('confirmNo').onclick=()=>finishConfirmation(false);
+$('confirmYes').onclick=()=>finishConfirmation(true);
+$('confirmDialog').addEventListener('cancel',e=>{e.preventDefault();finishConfirmation(false);});
+function showTransfer(title,value,importing=false){
+  $('transferTitle').textContent=title;
+  $('transferText').value=value;
+  $('transferText').readOnly=!importing;
+  $('transferHelp').textContent=importing?'Pega el JSON o selecciona un archivo desde Importar preset.':'Puedes seleccionar el texto y copiarlo con Ctrl+C si OBS no permite descargar o acceder al portapapeles.';
+  $('transferImport').hidden=!importing;
+  $('transferDownload').hidden=importing||title!=='Exportar preset';
+  $('transferDialog').showModal();
+}
+$('transferClose').onclick=()=>$('transferDialog').close();
+$('transferCopy').onclick=async()=>{
+  $('transferText').focus();$('transferText').select();
+  try{await navigator.clipboard.writeText($('transferText').value);toast('Copiado.');}
+  catch{toast('Texto seleccionado. Pulsa Ctrl+C para copiar.');}
+};
+$('transferDownload').onclick=()=>{
+  const url=URL.createObjectURL(new Blob([$('transferText').value],{type:'application/json'}));
+  const anchor=el('a');anchor.href=url;anchor.download='streamcounter-preset.json';anchor.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+async function importText(value){
+  if(new Blob([value]).size>512000)throw Error('El archivo supera 500 KB.');
+  const preset=sanitize(JSON.parse(value));
+  if(await askConfirmation('¿Reemplazar la sesión y sus atajos con este preset?'))return dispatch({type:'import',value:preset});
+  return false;
+}
+$('transferImport').onclick=async()=>{
+  try{if(await importText($('transferText').value))$('transferDialog').close();}
+  catch(error){toast('Importación: '+error.message);}
+};
 function freshId(){return 'e_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,10);}
 function reduce(current,action,stamp){
   const next=clone(current);const c=next.counters.find(item=>item.id===action.id);
@@ -306,7 +361,13 @@ function reduce(current,action,stamp){
   }else if(action.type==='settings'){Object.assign(next.settings,action.patch);}
   else if(action.type==='keys'){next.hotkeys=action.keys;}
   else if(action.type==='edit'){
-    if(c)Object.assign(c,action.counter);else{if(next.counters.length>=60)throw Error('Máximo de 60 contadores.');next.counters.push(action.counter);}
+    if(c){
+      if(c.count!==action.counter.count){
+        next.undoStack.push({counterId:c.id,prevCount:c.count,prevActiveWidgetId:next.activeWidgetId,historyId:action.token});
+        next.history.push({id:action.token,counterId:c.id,name:action.counter.name,emoji:action.counter.emoji,delta:action.counter.count-c.count,newValue:action.counter.count,time:new Date(stamp).toLocaleTimeString('es-ES'),source:'edición'});
+      }
+      Object.assign(c,action.counter);
+    }else{if(next.counters.length>=60)throw Error('Máximo de 60 contadores.');next.counters.push(action.counter);}
     next.hotkeys.counterKeys[action.counter.id]=action.key;
   }else if(action.type==='delete'){next.counters=next.counters.filter(item=>item.id!==action.id);if(next.activeWidgetId===action.id)next.activeWidgetId=null;delete next.hotkeys.counterKeys[action.id];next.undoStack=next.undoStack.filter(u=>u.counterId!==action.id);}
   else if(action.type==='reset'){next.counters.forEach(item=>{item.count=0;item.lastHitAt=0;});next.history=[];next.undoStack=[];next.lastEvent=null;next.shownAt=stamp;}
@@ -361,6 +422,7 @@ function renderOverlay(){
   }tick();
 }
 function tick(){
+  clearTimeout(ticker);ticker=0;
   const time=now(),c=state.counters.find(item=>item.id===state.activeWidgetId),left=Math.max(0,state.cooldownUntil-time);
   const hidden=!c||(state.settings.autoHideSec>0&&state.shownAt>0&&time>=state.shownAt+state.settings.autoHideSec*1000);
   overlay.classList.toggle('hidden',hidden);$('visibility').textContent=hidden?'Oculto':'En pantalla';
@@ -368,15 +430,25 @@ function tick(){
   const duration=state.cooldownUntil-state.lastIncrementAt;overlay.querySelector('.cool-fill').style.transform='scaleX('+(duration>0?Math.min(1,left/duration):0)+')';$('globalCooldown').textContent=left?'Bloqueo global · '+Math.ceil(left/1000)+'s':'';
   // Defensive cleanup also covers reduced motion and interrupted animations.
   overlay.querySelectorAll('.float,.particle').forEach(node=>{if(!node.dataset.created)node.dataset.created=time;else if(time-Number(node.dataset.created)>1200)node.remove();});
+  const hideAt=c&&state.settings.autoHideSec>0&&state.shownAt>0?state.shownAt+state.settings.autoHideSec*1000:0;
+  if(left>0||overlay.querySelector('.float,.particle'))ticker=setTimeout(tick,100);
+  else if(hideAt>time)ticker=setTimeout(tick,Math.min(2147483647,hideAt-time+5));
 }
 function entries(keys=state.hotkeys){return [['togglePanel','Abrir / cerrar ajustes',keys.togglePanel],['incrementActive','Sumar al activo',keys.incrementActive],['decrementActive','Restar al activo',keys.decrementActive],['hideAll','Ocultar todo',keys.hideAll],['undoLast','Deshacer',keys.undoLast],...keys.slots.map((v,i)=>['slot'+i,'Mostrar contador '+(i+1),v]),...state.counters.map(c=>['counter:'+c.id,c.name,keys.counterKeys[c.id]||''])];}
 function conflicts(keys){const seen=new Set(),dupes=new Set();for(const [,label,key] of entries(keys)){if(key&&seen.has(key))dupes.add(key);seen.add(key);}return [...dupes];}
 function formatKey(key){return key.replace(/Key/g,'').replace(/Digit/g,'').replace(/Control/g,'Ctrl').replace(/Space/g,'Espacio')||'Sin asignar';}
 function combo(e){return [...(e.ctrlKey?['Control']:[]),...(e.altKey?['Alt']:[]),...(e.shiftKey?['Shift']:[]),...(e.metaKey?['Meta']:[]),e.code].join('+');}
 function capture(input,onValue){input.addEventListener('keydown',e=>{e.preventDefault();e.stopPropagation();if(e.code==='Escape'){input.blur();return;}if(['ControlLeft','ControlRight','ShiftLeft','ShiftRight','AltLeft','AltRight','MetaLeft','MetaRight'].includes(e.code))return;const key=e.code==='Delete'?'':keyCombo(combo(e));if(!key&&e.code!=='Delete'){toast('Esta combinación no está disponible.');return;}onValue(key);});}
-function renderKeys(){const root=$('hotkeys');if(root.contains(document.activeElement))return;root.replaceChildren();for(const [name,label,key] of entries().filter(([name])=>!name.startsWith('counter:'))){const field=el('label','',label),input=el('input');input.readOnly=true;input.value=formatKey(key);capture(input,async value=>{if(name==='togglePanel'&&!value){toast('Asigna una combinación para poder abrir los ajustes.');return;}const keys=clone(state.hotkeys);if(name.startsWith('slot'))keys.slots[Number(name.slice(4))]=value;else keys[name]=value;if(conflicts(keys).length){toast('Conflicto de atajos. Libera primero esa combinación.');return;}input.blur();await dispatch({type:'keys',keys});});field.append(input);root.append(field);}$('keyConflicts').textContent=conflicts(state.hotkeys).length?'Conflictos importados: '+conflicts(state.hotkeys).map(formatKey).join(', '):'';}
+function renderKeys(){const root=$('hotkeys');if(root.contains(document.activeElement))return;root.replaceChildren();for(const [name,label,key] of entries().filter(([name])=>!name.startsWith('counter:'))){const field=el('label','',label),input=el('input');input.readOnly=true;input.value=formatKey(key);capture(input,async value=>{if(name==='togglePanel'&&!value){toast('Asigna una combinación para poder abrir los ajustes.');return;}const keys=clone(state.hotkeys);if(name.startsWith('slot'))keys.slots[Number(name.slice(4))]=value;else keys[name]=value;if(value===RECOVERY_KEY||entries(keys).some(([other,,assigned])=>other!==name&&value&&assigned===value)){toast('Combinación ocupada o reservada para recuperación.');return;}input.blur();await dispatch({type:'keys',keys});});field.append(input);root.append(field);}$('keyConflicts').textContent=conflicts(state.hotkeys).length?'Conflictos importados: '+conflicts(state.hotkeys).map(formatKey).join(', '):'';}
 function keyboard(e){
-  if(e.repeat||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.target.isContentEditable||$('editor').open)return;
+  if(!e.repeat&&isOBS&&combo(e)===RECOVERY_KEY){
+    e.preventDefault();e.stopPropagation();
+    if(confirmationResolve)finishConfirmation(false);
+    document.querySelectorAll('dialog[open]').forEach(dialog=>dialog.close());
+    document.body.classList.add('panel-open');document.activeElement?.blur();window.scrollTo(0,0);
+    return;
+  }
+  if(e.repeat||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||e.target.isContentEditable||document.querySelector('dialog[open]'))return;
   const key=combo(e);
   if(key===state.hotkeys.togglePanel&&isOBS){e.preventDefault();togglePanel();return;}
   if(isOBS&&cloudMode)return;
@@ -390,21 +462,28 @@ function keyboard(e){
   else dispatch({type:'hit',id:name.slice(8),delta:1});
 }
 function togglePanel(){document.body.classList.toggle('panel-open');document.activeElement?.blur();window.scrollTo(0,0);}
-addEventListener('keydown',keyboard);
+addEventListener('keydown',keyboard,true);
 function openEditor(id=null){editId=id;const c=state.counters.find(item=>item.id===id)||{name:'',emoji:'🎬',count:0,cooldown:15,goal:0,command:''};for(const [field,key] of [['counterName','name'],['counterEmoji','emoji'],['counterCount','count'],['counterCooldown','cooldown'],['counterGoal','goal'],['counterCommand','command']])$(field).value=c[key];$('counterKey').dataset.key=state.hotkeys.counterKeys[id]||'';$('counterKey').value=formatKey($('counterKey').dataset.key);$('deleteCounter').hidden=!id;$('editTitle').textContent=id?'Editar contador':'Nuevo contador';$('editor').showModal();}
 capture($('counterKey'),key=>{$('counterKey').dataset.key=key;$('counterKey').value=formatKey(key);});
-$('editForm').addEventListener('submit',async e=>{e.preventDefault();const id=editId||freshId(),existing=state.counters.find(c=>c.id===id);const counter={id,name:text($('counterName').value.trim()),emoji:text($('counterEmoji').value,24),count:number($('counterCount').value,0,999999999),cooldown:number($('counterCooldown').value,0,3600),goal:number($('counterGoal').value,0,999999999),command:command($('counterCommand').value),lastHitAt:existing?.lastHitAt||0};if(!counter.name)return toast('Introduce un nombre.');const keys=clone(state.hotkeys);keys.counterKeys[id]=$('counterKey').dataset.key;if(entries(keys).some(([name,,key])=>name!=='counter:'+id&&key&&key===keys.counterKeys[id]))return toast('El atajo ya está asignado.');if(state.counters.some(c=>c.id!==id&&c.command&&c.command===counter.command))return toast('El comando ya está asignado.');if(await dispatch({type:'edit',id,counter,key:keys.counterKeys[id]}))$('editor').close();});
-$('cancelEdit').onclick=()=>$('editor').close();$('deleteCounter').onclick=async()=>{if(confirm('¿Eliminar este contador?')&&await dispatch({type:'delete',id:editId}))$('editor').close();};
+$('editForm').addEventListener('submit',async e=>{e.preventDefault();const id=editId||freshId(),existing=state.counters.find(c=>c.id===id);const counter={id,name:text($('counterName').value.trim()),emoji:text($('counterEmoji').value,24),count:number($('counterCount').value,0,999999999),cooldown:number($('counterCooldown').value,0,3600),goal:number($('counterGoal').value,0,999999999),command:command($('counterCommand').value),lastHitAt:existing?.lastHitAt||0};if(!counter.name)return toast('Introduce un nombre.');const keys=clone(state.hotkeys);keys.counterKeys[id]=$('counterKey').dataset.key;if(keys.counterKeys[id]===RECOVERY_KEY||entries(keys).some(([name,,key])=>name!=='counter:'+id&&key&&key===keys.counterKeys[id]))return toast('El atajo ya está asignado.');if(state.counters.some(c=>c.id!==id&&c.command&&c.command===counter.command))return toast('El comando ya está asignado.');if(await dispatch({type:'edit',id,counter,key:keys.counterKeys[id]}))$('editor').close();});
+$('cancelEdit').onclick=()=>$('editor').close();$('deleteCounter').onclick=async()=>{if(await askConfirmation('¿Eliminar este contador?')&&await dispatch({type:'delete',id:editId}))$('editor').close();};
 $('add').onclick=()=>openEditor();$('hide').onclick=()=>dispatch({type:'hide'});$('undo').onclick=()=>dispatch({type:'undo'});$('show').onclick=()=>dispatch({type:'show',id:state.activeWidgetId||state.counters[0]?.id});
-const cinemaPresetButton=button('Cargar 30 de cine y series',()=>{
-  if(confirm('¿Cargar los 30 contadores? Reemplaza la sesión, los ajustes y los atajos actuales. Exporta primero si quieres conservarlos.'))dispatch({type:'import',value:clone(initial)});
+const cinemaPresetButton=button('Cargar 30 de cine y series',async()=>{
+  if(await askConfirmation('¿Cargar los 30 contadores? Reemplaza la sesión, los ajustes y los atajos actuales. Exporta primero si quieres conservarlos.'))dispatch({type:'import',value:clone(initial)});
 });
 $('import').before(cinemaPresetButton);
-$('reset').onclick=async()=>{if(Date.now()>resetUntil){resetUntil=Date.now()+4000;$('reset').textContent='Confirmar reinicio';return;}if(await dispatch({type:'reset'}))toast('Contadores reiniciados.');resetUntil=0;$('reset').textContent='Reiniciar todo';};
+$('reset').onclick=async()=>{if(Date.now()>resetUntil){resetUntil=Date.now()+4000;$('reset').textContent='Confirmar reinicio';clearTimeout(resetTimer);resetTimer=setTimeout(()=>{resetUntil=0;$('reset').textContent='Reiniciar todo';},4000);return;}if(await dispatch({type:'reset'}))toast('Contadores reiniciados.');resetUntil=0;$('reset').textContent='Reiniciar todo';};
 for(const name of ['theme','obsBg','autoHideSec','twitchAutoShow'])$(name).addEventListener('change',()=>dispatch({type:'settings',patch:{[name]:name==='twitchAutoShow'?$(name).checked:$(name).value}}));
-$('export').onclick=()=>{const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=el('a');a.href=url;a.download='streamcounter-preset.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
-$('import').onclick=()=>$('file').click();$('file').onchange=async e=>{const file=e.target.files[0];try{if(!file)return;if(file.size>512000)throw Error('El archivo supera 500 KB.');const value=sanitize(JSON.parse(await file.text()));if(confirm('¿Reemplazar la sesión con este preset?'))await dispatch({type:'import',value});}catch(error){toast('Importación: '+error.message);}finally{e.target.value='';}};
-async function copy(value){try{await navigator.clipboard.writeText(value);toast('Copiado.');}catch{prompt('Copia este texto',value);}}
+$('export').onclick=()=>showTransfer('Exportar preset',JSON.stringify(state,null,2));
+$('import').onclick=()=>$('file').click();
+$('import').after(button('Pegar preset JSON',()=>showTransfer('Importar preset','',true)));
+$('file').onchange=async e=>{
+  const file=e.target.files[0];
+  try{if(file){if(file.size>512000)throw Error('El archivo supera 500 KB.');await importText(await file.text());}}
+  catch(error){toast('Importación: '+error.message);}
+  finally{e.target.value='';}
+};
+async function copy(value){try{await navigator.clipboard.writeText(value);toast('Copiado.');}catch{showTransfer('Copiar texto',value);}}
 $('summary').onclick=()=>copy('StreamCounter · '+new Date().toLocaleString('es-ES')+'\n'+state.counters.map(c=>`${c.emoji} ${c.name}: ${c.count}${c.goal?' / '+c.goal:''}`).join('\n'));
 $('obsLink').onclick=()=>{const url=new URL(location.href);url.search='?mode=obs';url.hash='';copy(url.href);};$('obsControls').onclick=()=>document.body.classList.toggle('panel-open');
 // Twitch lifecycle: a single socket, one reconnect timer, bounded deduplication.
@@ -439,14 +518,14 @@ async function connectCloud(config,password='',restore=false){
     $('pin').value='';$('cloudIdentity').textContent='UID de esta cuenta: '+user.uid;
     if(config.remember)localStorage.setItem(CLOUD_KEY,JSON.stringify(config));
     const active=cloud;
-    active.unsub.push(api.onValue(api.ref(db,'.info/serverTimeOffset'),snap=>{offset=Number(snap.val())||0;}));
+    active.unsub.push(api.onValue(api.ref(db,'.info/serverTimeOffset'),snap=>{offset=Number(snap.val())||0;tick();}));
     active.unsub.push(api.onValue(api.ref(db,'.info/connected'),snap=>{active.connected=snap.val()===true;cloudStatus(active.connected?'Nube conectada':'Nube sin conexión',active.connected);}));
     active.unsub.push(api.onValue(active.ref,snap=>{if(cloud!==active)return;try{if(!snap.exists()){active.ready=false;$('initializeRoom').hidden=isOBS;cloudStatus('Sala sin crear');return;}active.ready=true;$('initializeRoom').hidden=true;applyState(normalizeRemote(snap.val()));}catch(error){active.ready=false;toast('Estado remoto no válido: '+error.message);}},error=>{active.ready=false;cloudStatus('Acceso denegado');toast(error.message);}));
   }catch(error){cloudStatus('Nube no disponible');toast(error.message||'No se pudo iniciar Firebase.');}
 }
 $('cloudForm').onsubmit=e=>{e.preventDefault();connectCloud({apiKey:$('apiKey').value.trim(),databaseURL:$('databaseURL').value.trim(),room:$('room').value.trim(),email:$('email').value.trim(),remember:$('rememberCloud').checked},$('pin').value);};
 $('disconnectCloud').onclick=()=>leaveCloud();
-$('initializeRoom').onclick=async()=>{if(isOBS||!cloud?.connected)return;if(!confirm('¿Crear esta sala con los contadores locales actuales?'))return;try{const seed=clone(state);seed.revision=0;seed.cooldownUntil=0;seed.lastIncrementAt=0;seed.shownAt=now();await cloud.api.runTransaction(cloud.ref,value=>value===null?seed:undefined,{applyLocally:false});}catch(error){toast(error.message);}};
+$('initializeRoom').onclick=async()=>{if(isOBS||!cloud?.connected)return;if(!await askConfirmation('¿Crear esta sala con los contadores locales actuales?'))return;try{const seed=clone(state);seed.revision=0;seed.cooldownUntil=0;seed.lastIncrementAt=0;seed.shownAt=now();await cloud.api.runTransaction(cloud.ref,value=>value===null?seed:undefined,{applyLocally:false});}catch(error){toast(error.message);}};
 // OBS cloud is read-only at both UI and action entry points; use a read-only Firebase account as well.
 if(isOBS){lastEvent=state.lastEvent?.id||'';$('obsControls').textContent='Cerrar ajustes';$('obsControls').setAttribute('aria-label','Cerrar ajustes');$('obsControls').onclick=togglePanel;}
 if(localOBS){
@@ -456,13 +535,13 @@ if(localOBS){
   $('preview').hidden=true;
   $('preview').closest('.box').querySelector('h2').textContent='Ajustes del overlay';
   $('preview').closest('.box').querySelector(':scope > .note').textContent='Uso directo en OBS: Archivo local → index.html. Abre Interactuar y pulsa el atajo de ajustes (P inicialmente). Este panel también se ve en la emisión: configúralo fuera de directo. Puedes personalizar los atajos más abajo.';
-  const resetKeys=button('Restaurar atajos predeterminados',()=>{if(confirm('¿Restaurar los atajos?'))dispatch({type:'keys',keys:clone(DEFAULT_KEYS)});});
-  $('hotkeys').before(resetKeys);
+  const resetKeys=button('Restaurar atajos predeterminados',async()=>{if(await askConfirmation('¿Restaurar los atajos?'))dispatch({type:'keys',keys:clone(DEFAULT_KEYS)});});
+  $('hotkeys').before(resetKeys,el('p','note','Recuperación de ajustes: Ctrl + Alt + Shift + P. Funciona incluso si olvidaste tu atajo. El panel también aparece en la emisión.'));
 }
 render();
-const ticker=setInterval(()=>{tick();if(resetUntil&&Date.now()>resetUntil){resetUntil=0;$('reset').textContent='Reiniciar todo';}},100);
+
 try{const config=JSON.parse(localStorage.getItem(CLOUD_KEY)||'null');if(config&&!localOBS){for(const key of ['apiKey','databaseURL','room','email'])$(key).value=config[key]||'';$('rememberCloud').checked=true;connectCloud(config,'',true);}}catch{}
-function cleanup(){if(disposed)return;disposed=true;clearInterval(ticker);clearTimeout(toastTimer);stopTwitch();channel?.close();if(cloud){cloud.unsub.forEach(fn=>fn());cloud.api.goOffline(cloud.db);}removeEventListener('storage',storageEvent);removeEventListener('keydown',keyboard);}
+function cleanup(){if(disposed)return;disposed=true;clearTimeout(ticker);clearTimeout(resetTimer);clearTimeout(toastTimer);stopTwitch();channel?.close();if(cloud){cloud.unsub.forEach(fn=>fn());cloud.api.goOffline(cloud.db);}removeEventListener('storage',storageEvent);removeEventListener('keydown',keyboard,true);}
 addEventListener('pagehide',cleanup,{once:true});addEventListener('pageshow',e=>{if(e.persisted)location.reload();});
 </script>
 </body>
