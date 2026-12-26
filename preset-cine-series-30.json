@@ -1,0 +1,333 @@
+{
+  "counters": [
+    {
+      "id": "terror_1",
+      "name": "Muerte",
+      "emoji": "💀",
+      "command": "!muerte",
+      "cooldown": 15,
+      "goal": 10,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "terror_2",
+      "name": "Susto / Jumpscare",
+      "emoji": "😱",
+      "command": "!susto",
+      "cooldown": 10,
+      "goal": 8,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "terror_3",
+      "name": "Decisión estúpida",
+      "emoji": "🤦",
+      "command": "!estupida",
+      "cooldown": 15,
+      "goal": 5,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "terror_4",
+      "name": "No hay cobertura",
+      "emoji": "📵",
+      "command": "!sinred",
+      "cooldown": 20,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "terror_5",
+      "name": "Se cae huyendo",
+      "emoji": "🏃",
+      "command": "!caida",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "terror_6",
+      "name": "Gato falso susto",
+      "emoji": "🐈",
+      "command": "!gato",
+      "cooldown": 20,
+      "goal": 3,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_7",
+      "name": "Beso",
+      "emoji": "💋",
+      "command": "!beso",
+      "cooldown": 10,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_8",
+      "name": "Declaración de amor",
+      "emoji": "❤️",
+      "command": "!amor",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_9",
+      "name": "Ruptura sentimental",
+      "emoji": "💔",
+      "command": "!ruptura",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_10",
+      "name": "Alguien llora",
+      "emoji": "😭",
+      "command": "!llanto",
+      "cooldown": 10,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_11",
+      "name": "Mentira evidente",
+      "emoji": "🤥",
+      "command": "!mentira",
+      "cooldown": 10,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_12",
+      "name": "Giro de guion",
+      "emoji": "🔀",
+      "command": "!giro",
+      "cooldown": 20,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_13",
+      "name": "Traición",
+      "emoji": "🗡️",
+      "command": "!traicion",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_14",
+      "name": "Secreto revelado",
+      "emoji": "🤫",
+      "command": "!secreto",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_15",
+      "name": "Flashback",
+      "emoji": "⏪",
+      "command": "!flashback",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_16",
+      "name": "Sueño o pesadilla",
+      "emoji": "💤",
+      "command": "!sueno",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_17",
+      "name": "Llamada interrumpida",
+      "emoji": "☎️",
+      "command": "!llamada",
+      "cooldown": 10,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_18",
+      "name": "Se va la luz",
+      "emoji": "💡",
+      "command": "!apagon",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_19",
+      "name": "Puerta que se abre sola",
+      "emoji": "🚪",
+      "command": "!puerta",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_20",
+      "name": "Aparece un fantasma",
+      "emoji": "👻",
+      "command": "!fantasma",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_21",
+      "name": "Aparece un monstruo",
+      "emoji": "👹",
+      "command": "!monstruo",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_22",
+      "name": "Ataque zombi",
+      "emoji": "🧟",
+      "command": "!zombi",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_23",
+      "name": "Pelea",
+      "emoji": "🥊",
+      "command": "!pelea",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_24",
+      "name": "Disparo",
+      "emoji": "🔫",
+      "command": "!disparo",
+      "cooldown": 10,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_25",
+      "name": "Explosión",
+      "emoji": "💥",
+      "command": "!explosion",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_26",
+      "name": "Persecución en coche",
+      "emoji": "🚗",
+      "command": "!persecucion",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_27",
+      "name": "Llega la policía",
+      "emoji": "🚓",
+      "command": "!policia",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_28",
+      "name": "Brindis",
+      "emoji": "🥂",
+      "command": "!brindis",
+      "cooldown": 10,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_29",
+      "name": "Pista descubierta",
+      "emoji": "🔎",
+      "command": "!pista",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    },
+    {
+      "id": "cine_30",
+      "name": "Plan que sale mal",
+      "emoji": "🙃",
+      "command": "!planfallido",
+      "cooldown": 15,
+      "goal": 0,
+      "count": 0,
+      "lastHitAt": 0
+    }
+  ],
+  "activeWidgetId": "terror_1",
+  "settings": {
+    "theme": "violet",
+    "obsBg": "transparent",
+    "autoHideSec": 8,
+    "twitchChannel": "",
+    "twitchAutoShow": true
+  },
+  "hotkeys": {
+    "togglePanel": "KeyP",
+    "incrementActive": "Space",
+    "decrementActive": "Minus",
+    "hideAll": "KeyH",
+    "undoLast": "Control+KeyZ",
+    "slots": [
+      "Digit1",
+      "Digit2",
+      "Digit3",
+      "Digit4",
+      "Digit5",
+      "Digit6",
+      "Digit7",
+      "Digit8",
+      "Digit9"
+    ],
+    "counterKeys": {}
+  },
+  "history": [],
+  "undoStack": []
+}
