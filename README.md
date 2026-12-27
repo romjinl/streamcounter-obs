@@ -30,6 +30,14 @@ Mantén la ventana Interactuar enfocada para que lleguen las teclas. Al hacer cl
 
 P abre inicialmente los ajustes. El panel de ajustes también aparece en la emisión, por lo que debes configurarlo antes de emitir o mientras otra escena esté al aire. El contador visible permanece limpio, sin botones de configuración.
 
+## Teclado y chat no son lo mismo
+
+- Las teclas (1 a 9, Espacio, menos) solo funcionan dentro de la ventana Interactuar. Los números seleccionan un contador y Espacio suma.
+
+- En el chat de Twitch no se escriben números, sino el comando del contador, por ejemplo !muerte o !susto. Antes hay que abrir los ajustes (P), escribir el nombre del canal y pulsar Conectar.
+
+- Para sumar desde el chat hace falta que el contador esté fuera del cooldown.
+
 ## Personalizar los atajos
 
 1. En Interactuar, pulsa P para abrir los ajustes. Desplázate hasta Atajos de teclado usando la rueda del ratón dentro del panel.

@@ -34,7 +34,9 @@ textarea{width:100%;min-height:90px;resize:vertical;background:#0d0f18;color:#ee
 // Single-file application. Cloud modules are loaded only when requested.
 const $ = id => document.getElementById(id);
 const requestedMode = new URLSearchParams(location.search).get('mode');
-const localOBS = (location.protocol === 'file:' && requestedMode !== 'panel') || requestedMode === 'local';
+// OBS serves "Local file" sources from http://absolute/, not file://.
+const localFile = location.protocol === 'file:' || location.hostname === 'absolute';
+const localOBS = (localFile && requestedMode !== 'panel') || requestedMode === 'local';
 const isOBS = localOBS || requestedMode === 'obs';
 const STATE_KEY = 'streamcounter.v2.state';
 const CLOUD_KEY = 'streamcounter.v2.cloud';
