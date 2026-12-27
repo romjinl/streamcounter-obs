@@ -6,6 +6,14 @@ contador eventos para twicth
 
 Guía de la versión local simplificada. Guarda el HTML en tu ordenador y manéjalo desde la ventana Interactuar de OBS. Incluye 30 contadores de cine y series con emojis distintos y atajos personalizables.
 
+## Uso rápido
+
+Una sola vez: añade el archivo como fuente Navegador (ver Instalar una vez), abre Interactuar, pulsa P, escribe el canal, pulsa Conectar, marca los contadores que vas a usar y pulsa Cerrar ajustes.
+
+En directo: el streamer y los moderadores escriben en el chat !muerte para sumar y !muerte -1 para corregir. Los demás espectadores no pueden sumar. No hace falta abrir ninguna ventana y el canal se vuelve a conectar solo al abrir OBS. El chat necesita Internet.
+
+El historial, los atajos, la edición de contadores y los presets están en Avanzado.
+
 ## Actualizar o reinstalar
 
 Corrección de esta versión: con Archivo local, OBS mostraba el panel de control completo en la emisión en lugar del contador. Si instalaste una versión anterior, cambia el archivo:
@@ -46,9 +54,9 @@ P abre inicialmente los ajustes. El panel de ajustes también aparece en la emis
 
 - Las teclas (1 a 9, Espacio, menos) solo funcionan dentro de la ventana Interactuar. Los números seleccionan un contador y Espacio suma.
 
-- En el chat de Twitch no se escriben números, sino el comando del contador, por ejemplo !muerte o !susto. Antes hay que abrir los ajustes (P), escribir el nombre del canal y pulsar Conectar.
+- En el chat de Twitch no se escriben números, sino el comando del contador, por ejemplo !muerte o !susto. Solo cuentan los del streamer y los moderadores.
 
-- Para sumar desde el chat hace falta que el contador esté fuera del cooldown.
+- Para sumar desde el chat hay que esperar a que termine el cooldown. Corregir con -1 funciona en cualquier momento.
 
 ## Personalizar los atajos
 
