@@ -6,9 +6,21 @@ contador eventos para twicth
 
 Guía de la versión local simplificada. Guarda el HTML en tu ordenador y manéjalo desde la ventana Interactuar de OBS. Incluye 30 contadores de cine y series con emojis distintos y atajos personalizables.
 
+## Actualizar o reinstalar
+
+Corrección de esta versión: con Archivo local, OBS mostraba el panel de control completo en la emisión en lugar del contador. Si instalaste una versión anterior, cambia el archivo:
+
+1. Antes de cambiar nada, si ya tienes contadores configurados, abre los ajustes y usa Exportar JSON para guardar una copia.
+
+1. Abre [index.html](https://raw.githubusercontent.com/romjinl/streamcounter-obs/main/index.html), pulsa Ctrl + S y guárdalo encima del anterior, en la misma carpeta y con el mismo nombre. Comprueba que no quede como index.html.txt.
+
+1. En OBS, haz doble clic en la fuente Navegador, pon ancho 600 y alto 240, pulsa Actualizar la caché de la página actual y acepta. Si habías puesto 900 para ver el panel, ya no hace falta.
+
+1. Clic derecho en la fuente → Interactuar, haz clic dentro y pulsa Espacio. Debe verse solo la tarjeta del contador y subir en 1. Ctrl + Z lo deshace.
+
 ## Instalar una vez
 
-1. Descarga el index.html actualizado y guárdalo en una carpeta fija, por ejemplo Documentos/StreamCounter. Conserva el nombre y la extensión .html.
+1. Descarga [index.html](https://raw.githubusercontent.com/romjinl/streamcounter-obs/main/index.html) (Ctrl + S en el navegador) y guárdalo en una carpeta fija, por ejemplo Documentos/StreamCounter. Conserva el nombre y la extensión .html.
 
 1. En OBS, añade una fuente Navegador. Marca Archivo local y selecciona index.html con Examinar. Esta versión abre el overlay automáticamente al cargar un archivo local.
 
