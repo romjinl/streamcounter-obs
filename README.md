@@ -50,6 +50,8 @@ Todo se maneja desde el chat de Twitch. Solo cuentan los mensajes del streamer y
 
 - `!nuevapeli` pone todos los contadores a cero para la siguiente película.
 
+- `!tema` pasa al siguiente tema de color. `!tema cyan` elige uno: violet, cyan, minimal o amber. También vale en español: violeta, cian, blanco o ámbar.
+
 - `!recuperarpeli` devuelve los números de la película anterior.
 
 La suma inicia el cooldown global. Hasta que termine la cuenta atrás, se bloquean las sumas de todos los contadores.
@@ -74,7 +76,7 @@ Ahí puedes cambiar el nombre, emoji, valor, comando, meta y segundos de cooldow
 
 ## Aspecto y visibilidad
 
-Abre Ajustes del overlay → Apariencia y visibilidad. Elige Violet, Cyan, Minimal o Amber. Usa Fondo OBS Transparente para superponer el contador sobre tu escena.
+Abre Ajustes del overlay → Apariencia y visibilidad. El tema (Violet, Cyan, Minimal o Amber) se elige en los ajustes principales, con una muestra de cada uno, o desde el chat con `!tema`, sin abrir nada en la emisión. Al cambiarlo, el contador aparece unos segundos para que veas el resultado. Usa Fondo OBS Transparente para superponer el contador sobre tu escena.
 
 Tarjeta, también en los ajustes principales, decide qué se ve detrás del texto:
 
