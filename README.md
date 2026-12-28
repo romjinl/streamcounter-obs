@@ -19,7 +19,7 @@ Un contador para ver películas en Twitch: muertes, sustos, besos y lo que quier
 3. Marca **Archivo local**, pulsa **Examinar** y elige `index.html`.
 4. Pon **Ancho** 600 y **Alto** 240.
 5. Deja sin marcar **Apagar fuente cuando no sea visible** y **Actualizar el navegador cuando la escena se active**. Pulsa Aceptar.
-6. Clic derecho en la fuente → **Interactuar**. Haz clic dentro de la ventana que se abre, aunque parezca vacía: salen los ajustes.
+6. Clic derecho en la fuente → **Interactuar**. En la ventana que se abre, haz clic en **Haz clic aquí para abrir los ajustes**.
 7. En **Chat de Twitch**, escribe el nombre del canal y pulsa **Conectar / reconectar**. Debe poner «Conectado».
 8. Pulsa **Cerrar ajustes**.
 
@@ -53,7 +53,7 @@ Cada contador tiene su propia espera de unos segundos, para que dos moderadores 
 
 ### Cambiar el aspecto
 
-Clic derecho en la fuente → **Interactuar** → clic dentro. Todo se cambia con el ratón: el tema, si se ve la tarjeta de fondo y cuánto tiempo se queda en pantalla. Más abajo eliges qué grupos de contadores usas.
+Clic derecho en la fuente → **Interactuar**. Mueve el ratón por esa ventana y haz clic en **Haz clic aquí para abrir los ajustes**. Todo se cambia con el ratón: el tema, si se ve la tarjeta de fondo y cuánto tiempo se queda en pantalla. Más abajo eliges qué grupos de contadores usas.
 
 ![Ajustes de aspecto](docs/img/ajustes.png)
 
@@ -116,7 +116,7 @@ Tus contadores, números y ajustes se conservan. Si vienes de la lista antigua d
 | `!muerte` no hace nada | Mira en los ajustes si el chat pone «Conectado» y si el canal está bien escrito. Quien escribe debe ser el streamer o moderador. |
 | La segunda suma no cuenta | Ese contador está en espera. Prueba pasados unos segundos. |
 | Sale un rectángulo negro | Tienes la versión antigua. Sigue los pasos de [Actualizar](#actualizar). |
-| No se abren los ajustes | Haz clic dentro de la ventana **Interactuar**, no en la vista previa de OBS. |
+| La ventana Interactuar sale vacía | Mueve el ratón por dentro: aparece el botón de los ajustes. Si no aparece, abre las propiedades de la fuente, comprueba que **Archivo local** apunta al `index.html` nuevo y pulsa **Actualizar la caché de la página actual**. |
 | El contador no se apaga | En los ajustes, en Aspecto, elige 8 s en lugar de «Siempre visible». |
 | Puse todo a cero sin querer | Escribe `!recuperarpeli`. |
 
