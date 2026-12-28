@@ -26,7 +26,7 @@ Novedades de esta versión: el fondo transparente ya no deja un rectángulo negr
 
 1. En OBS, haz doble clic en la fuente Navegador, pon ancho 600 y alto 240, pulsa Actualizar la caché de la página actual y acepta. Si habías puesto 900 para ver el panel, ya no hace falta.
 
-1. Clic derecho en la fuente → Interactuar y haz clic dentro. Deben abrirse los ajustes. Ciérralos con Cerrar ajustes y comprueba que se ve la escena alrededor del contador.
+1. Clic derecho en la fuente → Interactuar y haz clic dentro. Deben abrirse los ajustes. Ciérralos con Cerrar ajustes: el contador no se ve hasta el primer evento. Escribe !muerte en el chat y comprueba que aparece, sin rectángulo negro, y que luego se apaga.
 
 ## Instalar una vez
 
@@ -84,7 +84,7 @@ Tarjeta, también en los ajustes principales, decide qué se ve detrás del text
 
 - Sin fondo (solo texto): solo el emoji, el nombre y el número, con borde negro para que se lean.
 
-Auto-ocultar admite 0 para mantener el contador visible o un número de segundos para ocultarlo tras mostrarlo o actualizarlo. Una meta de 0 desactiva la barra. El confeti de metas e hitos no reproduce sonido.
+Entre eventos no se ve nada: el contador aparece cuando alguien escribe un comando y se apaga solo a los 8 segundos. Cambia ese tiempo en Segundos en pantalla tras cada evento, en los ajustes principales. Con 0 se queda siempre visible. Una meta de 0 desactiva la barra. El confeti de metas e hitos no reproduce sonido.
 
 ## Guardar y preparar otra sesión
 
@@ -102,7 +102,7 @@ Los cambios se guardan automáticamente en el almacenamiento del navegador de OB
 
 - Se ve un rectángulo negro alrededor del contador. Es la versión anterior: actualiza el archivo y la caché de la fuente. Comprueba también que Fondo OBS esté en Transparente.
 
-- El contador está oculto. Suma desde el chat o pulsa Mostrar activo en los ajustes. Comprueba Auto-ocultar y que la fuente esté visible en la escena.
+- El contador está oculto. Suma desde el chat o pulsa Mostrar activo en los ajustes. Es lo normal entre eventos. Comprueba también Segundos en pantalla y que la fuente esté visible en la escena.
 
 - No suma. Espera al final del cooldown y revisa que exista un contador activo. El bloqueo es global aunque cambies de contador.
 
