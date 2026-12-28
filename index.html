@@ -8,12 +8,17 @@
 :root{font-family:Inter,system-ui,-apple-system,sans-serif;color:#eeeef5;--accent:#b4a1ff;--line:#ffffff16;--muted:#a0a4b8;--surface:#141620}*{box-sizing:border-box}body{margin:0;background:#0b0c12;color-scheme:dark}button,input,select{font:inherit}button{cursor:pointer;color:inherit;background:#242735;border:1px solid var(--line);border-radius:10px;padding:11px 15px;transition:background .15s,transform .15s}button:hover{background:#32364a}button:active{transform:translateY(1px)}button:disabled{opacity:.42;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #b4a1ff;outline-offset:3px}.primary{background:#b4a1ff;color:#171125;font-weight:750}.primary:hover{background:#cbbdff}.danger{color:#ffabb6}input,select{width:100%;min-width:0;background:#0d0f18;color:#eeeef5;border:1px solid #ffffff24;border-radius:9px;padding:11px}input[type=checkbox]{width:auto}label,.field{display:grid;gap:7px;align-content:start;font-size:12px;color:#b9bdce}h1,h2,h3,p{margin:0}h1{font-size:23px;letter-spacing:-.8px}h2{font-size:18px}h3{font-size:14px}small,.muted{color:var(--muted);font-size:12px;line-height:1.6}header{border-bottom:1px solid var(--line);background:#10121bee;padding:22px max(24px,calc((100vw - 1400px)/2));display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px}.logo{display:grid;place-items:center;width:40px;height:40px;background:#b4a1ff;color:#201535;border-radius:12px;font-size:25px;font-weight:900}main{max-width:1450px;margin:auto;padding:28px;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(310px,1fr);gap:24px}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.between{justify-content:space-between}.stack{display:grid;gap:20px;align-content:start}.box{border:1px solid var(--line);border-radius:18px;background:linear-gradient(140deg,#181b27ee,#11131dee);padding:22px}.toolbar{margin:20px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{position:relative;padding:18px;border:1px solid var(--line);border-radius:14px;background:#11141e;overflow:hidden}.card.selected{border-color:#b4a1ff88;background:linear-gradient(135deg,#242039,#141722)}.card-head{display:flex;gap:10px;align-items:center}.emoji{font-size:27px}.counter-name{overflow-wrap:anywhere;flex:1;font-weight:650}.value{font-size:48px;line-height:1.2;font-weight:750;letter-spacing:-2px;font-variant-numeric:tabular-nums;margin:14px 0}.count-controls{display:flex;gap:8px}.count-controls .primary{flex:1}.card small{display:block;margin-top:8px}.tag{border:1px solid var(--line);padding:5px 9px;border-radius:100px;font-size:11px;color:#c2c6d6}.status{font-size:12px;color:#b9bdce}.status::before{content:'●';color:#8f95ab;margin-right:6px}.status.online::before{color:#6be0b3}.preview{position:relative;min-height:240px;display:grid;place-items:center;overflow:hidden;background-color:#080a10;background-image:linear-gradient(45deg,#ffffff04 25%,transparent 25%,transparent 75%,#ffffff04 75%),linear-gradient(45deg,#ffffff04 25%,transparent 25%,transparent 75%,#ffffff04 75%);background-size:24px 24px;background-position:0 0,12px 12px;border:1px solid var(--line);border-radius:13px;margin:17px 0;padding:16px}.overlay{--accent:#b4a1ff;--panel:linear-gradient(135deg,#241a3af5,#111522f5);width:min(100%,520px);border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);border-left:4px solid var(--accent);border-radius:16px;box-shadow:0 12px 36px #0007;padding:23px 26px;position:relative;opacity:1;transform:translateY(0);transition:opacity .28s,transform .28s;overflow:hidden;isolation:isolate}.overlay::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--panel)}.overlay.cyan,.theme-tile.cyan{--accent:#59dce9;--panel:linear-gradient(135deg,#102e37f5,#101822f5)}.overlay.amber,.theme-tile.amber{--accent:#ffd177;--panel:linear-gradient(135deg,#362915f5,#191711f5)}.overlay.minimal,.theme-tile.minimal{--accent:#f1f1f5;--panel:#111217f5}.overlay.hidden{opacity:0;transform:translateY(18px) scale(.97);pointer-events:none}.obs-top{display:flex;align-items:center;gap:13px}.obs-name{font-size:clamp(16px,4vw,25px);font-weight:750;overflow-wrap:anywhere;flex:1;letter-spacing:-.5px}.obs-count{font-size:clamp(36px,8vw,64px);font-variant-numeric:tabular-nums;font-weight:800;line-height:1;color:#fff;text-shadow:0 2px 6px #0008}.obs-emoji{font-size:35px}.goal-line{display:flex;justify-content:space-between;margin:18px 0 8px;font-size:11px;color:#d4d7e4}.track{height:5px;background:#ffffff16;border-radius:8px;overflow:hidden}.fill{height:100%;background:var(--accent);width:0;transition:width .25s}.cooldown{margin-top:13px;min-height:18px;font-size:11px;color:#c4c6d4;display:flex;justify-content:space-between;gap:8px}.cool-track{height:2px;background:#ffffff0b;margin-top:8px}.cool-fill{height:100%;background:var(--accent);transform-origin:left;transform:scaleX(0)}.hit{animation:impact .35s ease-out}.enter{animation:enter .35s ease-out}.particle{position:absolute;width:6px;height:9px;left:50%;top:45%;background:var(--accent);pointer-events:none;animation:confetti .85s ease-out forwards}.float{position:absolute;right:24px;top:12px;font-weight:800;color:var(--accent);animation:float .8s forwards;pointer-events:none}@keyframes impact{40%{transform:scale(1.035)}}@keyframes enter{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:translateX(0)}}@keyframes float{to{opacity:0;transform:translateY(-22px)}}@keyframes confetti{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}details{border-top:1px solid var(--line);padding-top:16px;margin-top:16px}summary{cursor:pointer;font-size:13px;font-weight:650;margin-bottom:14px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{grid-column:1/-1}.history{list-style:none;padding:0;margin:16px 0 0;max-height:270px;overflow:auto}.history li{display:flex;gap:10px;align-items:center;padding:11px 0;border-top:1px solid var(--line);font-size:12px}.history time{color:var(--muted);font-variant-numeric:tabular-nums}.history .event{flex:1;overflow-wrap:anywhere}.history b{color:#b4a1ff}dialog{background:#161925;color:#eeeef5;border:1px solid #ffffff26;border-radius:18px;padding:25px;max-width:540px;width:calc(100% - 32px);max-height:90vh}dialog::backdrop{background:#0009;backdrop-filter:blur(4px)}dialog form{display:grid;gap:16px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#282337;border:1px solid #b4a1ff66;color:#fff;padding:13px 20px;border-radius:12px;z-index:20;max-width:90vw;font-size:13px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;color:#bfc7da;background:#090c13;padding:13px;border-radius:9px}.note{font-size:12px;color:#aeb5c9;line-height:1.65;margin-top:12px}.obs-mode{background:transparent!important;min-height:0}.obs-mode header,.obs-mode main{display:none}.obs-mode #obsRoot{display:block;padding:18px}.obs-mode #obsRoot .overlay{width:min(100%,560px)}#obsRoot{display:none}#obsControls{display:none}.obs-mode #obsControls{display:block;position:fixed;right:8px;bottom:8px;opacity:0}.obs-mode #obsControls:focus-visible,.obs-mode #obsControls:hover{opacity:1}.obs-mode.panel-open main{display:grid}.obs-mode.panel-open{background:#0b0c12!important}.obs-mode.panel-open #obsRoot{display:none}.obs-mode.panel-open #obsControls{opacity:1}.chroma{background:#00ff00!important}.dark-bg{background:#090b12!important}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:1000px){main{grid-template-columns:1fr}.side{grid-row:1}.preview{min-height:210px}}@media(max-width:520px){header{padding:18px}main{padding:14px;gap:14px}.box{padding:16px}.grid{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.full{grid-column:auto}.obs-count{font-size:46px}.overlay{padding:20px}.tag{display:none}h1{font-size:20px}.count-controls button{min-height:44px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.particle,.float{display:none}}
 .obs-mode #obsControls{display:none!important}.obs-mode.panel-open #obsControls{display:block!important;opacity:1;z-index:10}.obs-mode.panel-open main{height:100vh;overflow-y:auto;display:block;padding:14px 14px 70px}.obs-mode.panel-open .side{margin-top:20px}.obs-mode.panel-open .stack{gap:14px}.local-obs #preview{display:none}.obs-mode.panel-open .box{margin-bottom:14px}
 textarea{width:100%;min-height:90px;resize:vertical;background:#0d0f18;color:#eeeef5;border:1px solid #ffffff44;padding:10px;font:12px monospace}dialog{max-height:calc(100vh - 16px);overflow:auto}#confirmDialog p{margin:12px 0}#transferDialog .row{margin-top:12px}
+.obs-mode #obsRoot{display:grid;justify-items:start;align-items:start}#obsRoot .overlay,.preview .overlay{grid-area:1/1}.obs-mode.panel-open #obsRoot{display:none}
+.recap{padding:14px 20px}.recap-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:17px;font-weight:750;margin-bottom:9px}.recap-total{color:var(--accent);white-space:nowrap}
+.recap-list{display:grid;gap:5px 20px;grid-template-columns:1fr 1fr;font-size:16px;font-weight:650}.recap-item{display:flex;align-items:center;gap:8px;min-width:0}.recap-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.recap-item b{color:var(--accent);font-size:19px;font-variant-numeric:tabular-nums}
+.recap-list.chips{grid-template-columns:repeat(7,1fr);gap:4px 10px}.recap-list.chips .recap-name{display:none}.recap-list.chips .recap-item{gap:5px}.recap-list.tiny{grid-template-columns:repeat(10,1fr);gap:2px 6px;font-size:12px}.recap-list.tiny b{font-size:13px}.recap-list.tiny .recap-item{gap:3px}
+.overlay.card-soft.recap,.overlay.card-none.recap{text-shadow:0 1px 3px #000}.overlay.card-none.recap{text-shadow:-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000,0 2px 6px #000}
 .theme-tile{--accent:#b4a1ff;--panel:linear-gradient(135deg,#241a3af5,#111522f5)}
 .themes{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:9px 0 16px}.theme-tile,.theme-tile:hover{display:flex;align-items:center;gap:8px;padding:10px 12px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);font-size:13px;font-weight:650;text-align:left}.theme-tile b{margin-left:auto;font-size:20px;color:var(--accent)}.theme-tile[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:1px}
 .choices{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}.choices button{padding:9px 13px;font-size:13px}.choices button[aria-pressed=true]{background:#b4a1ff;color:#171125;font-weight:750}
 .stepper{display:flex;gap:6px}.stepper input{flex:1;text-align:center;appearance:textfield;-moz-appearance:textfield}.stepper input::-webkit-inner-spin-button{display:none}.stepper button{flex:none;width:44px;padding:0;font-size:18px}
 .emojis{display:flex;flex-wrap:wrap;gap:4px}.emojis button{padding:5px 8px;font-size:19px;line-height:1.2}
-.picker{display:grid;gap:8px;margin:14px 0}.pick{display:flex;align-items:center;gap:9px;font-size:13px}#advanced>summary{margin:0}#advanced[open]>summary{margin-bottom:14px}
+.picker{display:grid;gap:18px;margin:14px 0}.pick-group{display:grid;gap:9px;justify-items:start}.pick-group>button{padding:9px 13px;font-size:13px}.pick-group>button[aria-pressed=true]{background:#b4a1ff;color:#171125;font-weight:750}.pick-group>button[aria-pressed=mixed]{border-color:#b4a1ff}.pick-list{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;width:100%}.pick code{color:var(--muted)}.pick{display:flex;align-items:center;gap:9px;font-size:13px}#advanced>summary{margin:0}#advanced[open]>summary{margin-bottom:14px}
 .obs-mode:not(.panel-open){overflow:hidden;cursor:pointer}.obs-mode:not(.panel-open) .toast{display:none}
 .overlay.card-soft{box-shadow:none}.overlay.card-soft::before{opacity:.5}
 .overlay.card-none{border-color:transparent;box-shadow:none}.overlay.card-none::before{display:none}
@@ -26,18 +31,18 @@ textarea{width:100%;min-height:90px;resize:vertical;background:#0d0f18;color:#ee
 <header><div class="brand"><div class="logo" aria-hidden="true">∑</div><div><h1>StreamCounter</h1><small>CONTROL DE DIRECTO</small></div></div><div class="row"><span id="syncStatus" class="status">Local</span><span class="tag">Sin audio</span></div></header>
 <main>
 <section class="stack">
-<div class="box"><div class="row between"><div><h2>Tus contadores</h2><small>Un momento, un contador en pantalla.</small></div><button id="add" class="primary">+ Nuevo</button></div><div class="row toolbar"><button id="hide">Ocultar todo</button><button id="undo">↶ Deshacer</button><span id="globalCooldown" class="muted"></span></div><div id="cards" class="grid"></div><div class="row toolbar"><button id="import">Importar preset</button><button id="export">Exportar JSON</button><input id="file" type="file" accept=".json,application/json" hidden></div></div>
-<div class="box" id="filmBox"><h2>Cambio de película</h2><div class="row toolbar"><button id="newFilm" class="primary">Nueva película</button><button id="recoverFilm">Recuperar la anterior</button></div><p class="note">Nueva película pone todos los contadores a cero y quita la espera. Si fue un error, Recuperar la anterior devuelve los números. En el chat: <code>!nuevapeli</code> y <code>!recuperarpeli</code>, solo el streamer y los moderadores.</p></div>
+<div class="box"><div class="row between"><div><h2>Tus contadores</h2><small>Un momento, un contador en pantalla.</small></div><button id="add" class="primary">+ Nuevo</button></div><div class="row toolbar"><button id="hide">Ocultar todo</button><button id="undo">↶ Deshacer</button></div><div id="cards" class="grid"></div><div class="row toolbar"><button id="import">Importar preset</button><button id="export">Exportar JSON</button><input id="file" type="file" accept=".json,application/json" hidden></div></div>
+<div class="box" id="filmBox"><h2>Cambio de película</h2><div class="row toolbar"><button id="showSummary">Mostrar resumen</button><button id="newFilm" class="primary">Nueva película</button><button id="recoverFilm">Recuperar la anterior</button></div><p class="note">Al acabar, Mostrar resumen cierra los ajustes y enseña los totales en la emisión durante 20 segundos. Nueva película pone todos los contadores a cero y quita las esperas. Si fue un error, Recuperar la anterior devuelve los números. En el chat: <code>!resumen</code>, <code>!nuevapeli</code> y <code>!recuperarpeli</code>, solo el streamer y los moderadores.</p></div>
 <div class="box"><div class="row between"><h2>Historial de la película</h2><button id="summary">Copiar resumen</button></div><ol id="history" class="history"></ol></div>
 </section>
 <aside class="stack side">
 <div class="box"><div class="row between"><h2>Vista previa OBS</h2><span id="visibility" class="tag">En pantalla</span></div><div class="preview" id="preview"></div><div class="row"><button id="show" class="primary">Mostrar activo</button><button id="obsLink">Copiar URL OBS</button></div><details><summary>Apariencia y visibilidad</summary><div class="fields"><div class="full" id="themeBox"><small>Tema · en el chat: <code>!tema</code> pasa al siguiente, <code>!tema cyan</code> elige uno</small><div id="themes" class="themes" role="group" aria-label="Tema"></div></div><div class="full"><small>Fondo de la fuente</small><div id="obsBg" class="choices" role="group" aria-label="Fondo de la fuente"></div></div><div class="full"><small>Tarjeta</small><div id="cardBg" class="choices" role="group" aria-label="Tarjeta"></div></div><div class="full"><small>Tiempo en pantalla tras cada evento</small><div id="autoHideSec" class="choices" role="group" aria-label="Tiempo en pantalla tras cada evento"></div></div><label><span>Chat</span><span><input id="twitchAutoShow" type="checkbox"> Mostrar al recibir comando</span></label></div></details><p class="note">GitHub Pages · añade la URL con <code>?mode=obs</code> como fuente Navegador (600 × 240). Activa Firebase para sincronizar con OBS desde otro navegador. En modo local, abre «Interactuar» en OBS y haz clic en la fuente para ver los ajustes.</p></div>
-<div class="box"><div class="row between"><h2>Chat de Twitch</h2><span id="twitchStatus" class="status">Desconectado</span></div><label style="margin:16px 0">Canal<input id="twitchChannel" placeholder="nombre_del_canal" maxlength="25" autocomplete="off"></label><div class="row"><button id="connectTwitch" class="primary">Conectar / reconectar</button><button id="disconnectTwitch">Desconectar</button></div><p class="note">Lectura anónima. Mantén una sola conexión al chat entre tus paneles. Los comandos respetan el bloqueo global.</p></div>
-<div class="box"><div class="row between"><h2>Control remoto</h2><span id="cloudStatus" class="status">Firebase opcional</span></div><details id="cloudDetails"><summary>Configurar Firebase</summary><form id="cloudForm" class="fields"><label class="full">API Key<input id="apiKey" required autocomplete="off"></label><label class="full">Database URL<input id="databaseURL" type="url" required placeholder="https://proyecto-default-rtdb.firebaseio.com"></label><label>Código de sala<input id="room" required pattern="[A-Za-z0-9_-]{3,48}" placeholder="cine-viernes"></label><label>Correo de tu cuenta Firebase<input id="email" type="email" required autocomplete="username"></label><label class="full">PIN / contraseña (mínimo 6 caracteres)<input id="pin" type="password" required minlength="6" autocomplete="current-password"></label><label class="full"><span><input id="rememberCloud" type="checkbox"> Recordar configuración y sesión en este dispositivo</span></label><button class="primary" type="submit">Conectar sala</button><button type="button" id="disconnectCloud">Volver a local</button></form><p id="cloudIdentity" class="note"></p><button id="initializeRoom" style="margin-top:12px" hidden>Crear sala con el preset local</button><p class="note">En Firebase, activa Authentication → Email/Password y crea una cuenta por moderador y otra para OBS. El PIN es la contraseña de esa cuenta. Configura los permisos antes de conectar. La clave API identifica el proyecto. Las reglas autorizan a cada usuario.</p><details><summary>Reglas e instrucciones de seguridad</summary><p class="note">En Realtime Database → Reglas, adapta SALA y los UID de Authentication. Conserva los permisos en <code>roomAccess</code>, editables solo desde la consola. La cuenta OBS debe tener <code>read: true</code> y <code>write: false</code>. El botón siguiente muestra las reglas y un ejemplo de permisos. Usa contraseñas largas y únicas. No publiques contraseñas ni tokens en Git.</p><pre id="rules"></pre><p class="note">Ejemplo de datos que debes crear en la consola, junto a <code>rooms</code></p><pre id="accessExample"></pre><p class="note">Las transacciones serializan las acciones de los moderadores y las reglas impiden acortar un cooldown al sumar. Los usuarios con escritura pueden editar presets y reiniciar la sesión. Son usuarios de confianza.</p></details></details><p class="note">Cada dispositivo inicia sesión. Para OBS, abre su URL en «Interactuar», haz clic en la fuente y conecta la cuenta de lectura. Cerrar ajustes vuelve al overlay. Si se pierde la nube, se bloquean las acciones hasta reconectar o elegir «Volver a local».</p></div>
+<div class="box"><div class="row between"><h2>Chat de Twitch</h2><span id="twitchStatus" class="status">Desconectado</span></div><label style="margin:16px 0">Canal<input id="twitchChannel" placeholder="nombre_del_canal" maxlength="25" autocomplete="off"></label><div class="row"><button id="connectTwitch" class="primary">Conectar / reconectar</button><button id="disconnectTwitch">Desconectar</button></div><p class="note">Lectura anónima. Mantén una sola conexión al chat entre tus paneles. Cada contador tiene su propia espera entre sumas.</p></div>
+<div class="box"><div class="row between"><h2>Control remoto</h2><span id="cloudStatus" class="status">Firebase opcional</span></div><details id="cloudDetails"><summary>Configurar Firebase</summary><form id="cloudForm" class="fields"><label class="full">API Key<input id="apiKey" required autocomplete="off"></label><label class="full">Database URL<input id="databaseURL" type="url" required placeholder="https://proyecto-default-rtdb.firebaseio.com"></label><label>Código de sala<input id="room" required pattern="[A-Za-z0-9_-]{3,48}" placeholder="cine-viernes"></label><label>Correo de tu cuenta Firebase<input id="email" type="email" required autocomplete="username"></label><label class="full">PIN / contraseña (mínimo 6 caracteres)<input id="pin" type="password" required minlength="6" autocomplete="current-password"></label><label class="full"><span><input id="rememberCloud" type="checkbox"> Recordar configuración y sesión en este dispositivo</span></label><button class="primary" type="submit">Conectar sala</button><button type="button" id="disconnectCloud">Volver a local</button></form><p id="cloudIdentity" class="note"></p><button id="initializeRoom" style="margin-top:12px" hidden>Crear sala con el preset local</button><p class="note">En Firebase, activa Authentication → Email/Password y crea una cuenta por moderador y otra para OBS. El PIN es la contraseña de esa cuenta. Configura los permisos antes de conectar. La clave API identifica el proyecto. Las reglas autorizan a cada usuario.</p><details><summary>Reglas e instrucciones de seguridad</summary><p class="note">En Realtime Database → Reglas, adapta SALA y los UID de Authentication. Conserva los permisos en <code>roomAccess</code>, editables solo desde la consola. La cuenta OBS debe tener <code>read: true</code> y <code>write: false</code>. El botón siguiente muestra las reglas y un ejemplo de permisos. Usa contraseñas largas y únicas. No publiques contraseñas ni tokens en Git.</p><pre id="rules"></pre><p class="note">Ejemplo de datos que debes crear en la consola, junto a <code>rooms</code></p><pre id="accessExample"></pre><p class="note">Las transacciones serializan las acciones de los moderadores. Los usuarios con escritura pueden editar presets y reiniciar la sesión. Son usuarios de confianza.</p></details></details><p class="note">Cada dispositivo inicia sesión. Para OBS, abre su URL en «Interactuar», haz clic en la fuente y conecta la cuenta de lectura. Cerrar ajustes vuelve al overlay. Si se pierde la nube, se bloquean las acciones hasta reconectar o elegir «Volver a local».</p></div>
 </aside>
 </main>
 <div id="obsRoot"></div><button id="obsControls" aria-label="Abrir o cerrar panel de OBS">Panel</button>
-<dialog id="editor"><form id="editForm"><h2 id="editTitle">Editar contador</h2><div class="fields"><label class="full">Nombre<input id="counterName" required maxlength="80"></label><label>Emoji<input id="counterEmoji" maxlength="24"></label><div id="emojis" class="emojis full" role="group" aria-label="Elegir emoji"></div><div class="field"><span>Valor</span><input aria-label="Valor" id="counterCount" type="number" min="0" max="999999999" required></div><div class="field"><span>Cooldown global (segundos)</span><input aria-label="Cooldown global (segundos)" id="counterCooldown" type="number" min="0" max="3600" required></div><div class="field"><span>Meta (0 = sin meta)</span><input aria-label="Meta (0 = sin meta)" id="counterGoal" type="number" min="0" max="999999999" required></div><label class="full">Comando de Twitch<input id="counterCommand" placeholder="!muerte" maxlength="40" pattern="!?[A-Za-z0-9_áéíóúñÁÉÍÓÚÑ\-]*"></label></div><div class="row between"><button id="deleteCounter" type="button" class="danger">Eliminar</button><div class="row"><button id="cancelEdit" type="button">Cancelar</button><button class="primary" type="submit">Guardar</button></div></div></form></dialog>
+<dialog id="editor"><form id="editForm"><h2 id="editTitle">Editar contador</h2><div class="fields"><label class="full">Nombre<input id="counterName" required maxlength="80"></label><label>Emoji<input id="counterEmoji" maxlength="24"></label><div id="emojis" class="emojis full" role="group" aria-label="Elegir emoji"></div><div class="field"><span>Valor</span><input aria-label="Valor" id="counterCount" type="number" min="0" max="999999999" required></div><div class="field"><span>Espera entre sumas (segundos)</span><input aria-label="Espera entre sumas (segundos)" id="counterCooldown" type="number" min="0" max="3600" required></div><div class="field"><span>Meta (0 = sin meta)</span><input aria-label="Meta (0 = sin meta)" id="counterGoal" type="number" min="0" max="999999999" required></div><label class="full">Comando de Twitch<input id="counterCommand" placeholder="!muerte" maxlength="40" pattern="!?[A-Za-z0-9_áéíóúñÁÉÍÓÚÑ\-]*"></label></div><div class="row between"><button id="deleteCounter" type="button" class="danger">Eliminar</button><div class="row"><button id="cancelEdit" type="button">Cancelar</button><button class="primary" type="submit">Guardar</button></div></div></form></dialog>
 <dialog id="confirmDialog" aria-labelledby="confirmTitle"><h2 id="confirmTitle">Confirmar cambio</h2><p id="confirmMessage"></p><div class="row"><button id="confirmNo">Cancelar</button><button id="confirmYes" class="primary">Confirmar</button></div></dialog>
 <dialog id="transferDialog" aria-labelledby="transferTitle"><h2 id="transferTitle">Preset JSON</h2><p id="transferHelp" class="note"></p><textarea id="transferText" aria-label="Contenido del preset o resumen" spellcheck="false"></textarea><div class="row"><button id="transferCopy">Copiar texto</button><button id="transferDownload">Descargar JSON</button><button id="transferImport">Importar este JSON</button><button id="transferClose">Cerrar</button></div></dialog>
 <div id="toast" class="toast" role="status" hidden></div>
@@ -54,223 +59,51 @@ const STATE_KEY = 'streamcounter.v2.state';
 const CLOUD_KEY = 'streamcounter.v2.cloud';
 const CLIENT = crypto.randomUUID ? crypto.randomUUID() : Date.now() + '-' + Math.random();
 // Reserved chat commands to change film, for the streamer and moderators.
-const NEW_FILM='!nuevapeli',RECOVER_FILM='!recuperarpeli',THEME_COMMAND='!tema';
+const NEW_FILM='!nuevapeli',RECOVER_FILM='!recuperarpeli',THEME_COMMAND='!tema',SUMMARY_COMMAND='!resumen';
+const SUMMARY_MS=20000;
 const THEMES={violet:'Violet',cyan:'Cyan',minimal:'Minimal',amber:'Amber'};
 // Spanish names accepted in chat, without accents.
 const THEME_ALIASES={violeta:'violet',morado:'violet',cian:'cyan',azul:'cyan',minimo:'minimal',blanco:'minimal',ambar:'amber',amarillo:'amber'};
-const CINEMA_COUNTERS = [
-  [
-    "Muerte",
-    "💀",
-    "!muerte",
-    15,
-    10
+const COUNTER_GROUPS={
+  'Básicos':[
+    ['terror_1','Muerte','💀','!muerte',15,10],
+    ['terror_2','Susto','😱','!susto',10,8],
+    ['terror_3','Decisión estúpida','🤦','!estupida',15,5],
+    ['cine_7','Beso','💋','!beso',10,0],
+    ['cine_10','Alguien llora','😭','!llanto',10,0],
+    ['cine_12','Giro de guion','🔀','!giro',20,0]
   ],
-  [
-    "Susto / Jumpscare",
-    "😱",
-    "!susto",
-    10,
-    8
+  'Terror':[
+    ['terror_4','No hay cobertura','📵','!sinred',20,0],
+    ['terror_5','Se cae huyendo','🏃','!caida',15,0],
+    ['terror_6','Gato falso susto','🐈','!gato',20,3],
+    ['cine_18','Se va la luz','💡','!apagon',15,0],
+    ['cine_19','Puerta que se abre sola','🚪','!puerta',15,0],
+    ['cine_21','Aparece el monstruo','👹','!monstruo',15,0]
   ],
-  [
-    "Decisión estúpida",
-    "🤦",
-    "!estupida",
-    15,
-    5
+  'Acción':[
+    ['cine_24','Disparo','🔫','!disparo',10,0],
+    ['cine_25','Explosión','💥','!explosion',15,0],
+    ['cine_23','Pelea','🥊','!pelea',15,0],
+    ['cine_26','Persecución','🚗','!persecucion',15,0],
+    ['cine_30','Plan que sale mal','🙃','!planfallido',15,0]
   ],
-  [
-    "No hay cobertura",
-    "📵",
-    "!sinred",
-    20,
-    0
-  ],
-  [
-    "Se cae huyendo",
-    "🏃",
-    "!caida",
-    15,
-    0
-  ],
-  [
-    "Gato falso susto",
-    "🐈",
-    "!gato",
-    20,
-    3
-  ],
-  [
-    "Beso",
-    "💋",
-    "!beso",
-    10,
-    0
-  ],
-  [
-    "Declaración de amor",
-    "❤️",
-    "!amor",
-    15,
-    0
-  ],
-  [
-    "Ruptura sentimental",
-    "💔",
-    "!ruptura",
-    15,
-    0
-  ],
-  [
-    "Alguien llora",
-    "😭",
-    "!llanto",
-    10,
-    0
-  ],
-  [
-    "Mentira evidente",
-    "🤥",
-    "!mentira",
-    10,
-    0
-  ],
-  [
-    "Giro de guion",
-    "🔀",
-    "!giro",
-    20,
-    0
-  ],
-  [
-    "Traición",
-    "🗡️",
-    "!traicion",
-    15,
-    0
-  ],
-  [
-    "Secreto revelado",
-    "🤫",
-    "!secreto",
-    15,
-    0
-  ],
-  [
-    "Flashback",
-    "⏪",
-    "!flashback",
-    15,
-    0
-  ],
-  [
-    "Sueño o pesadilla",
-    "💤",
-    "!sueno",
-    15,
-    0
-  ],
-  [
-    "Llamada interrumpida",
-    "☎️",
-    "!llamada",
-    10,
-    0
-  ],
-  [
-    "Se va la luz",
-    "💡",
-    "!apagon",
-    15,
-    0
-  ],
-  [
-    "Puerta que se abre sola",
-    "🚪",
-    "!puerta",
-    15,
-    0
-  ],
-  [
-    "Aparece un fantasma",
-    "👻",
-    "!fantasma",
-    15,
-    0
-  ],
-  [
-    "Aparece un monstruo",
-    "👹",
-    "!monstruo",
-    15,
-    0
-  ],
-  [
-    "Ataque zombi",
-    "🧟",
-    "!zombi",
-    15,
-    0
-  ],
-  [
-    "Pelea",
-    "🥊",
-    "!pelea",
-    15,
-    0
-  ],
-  [
-    "Disparo",
-    "🔫",
-    "!disparo",
-    10,
-    0
-  ],
-  [
-    "Explosión",
-    "💥",
-    "!explosion",
-    15,
-    0
-  ],
-  [
-    "Persecución en coche",
-    "🚗",
-    "!persecucion",
-    15,
-    0
-  ],
-  [
-    "Llega la policía",
-    "🚓",
-    "!policia",
-    15,
-    0
-  ],
-  [
-    "Brindis",
-    "🥂",
-    "!brindis",
-    10,
-    0
-  ],
-  [
-    "Pista descubierta",
-    "🔎",
-    "!pista",
-    15,
-    0
-  ],
-  [
-    "Plan que sale mal",
-    "🙃",
-    "!planfallido",
-    15,
-    0
+  'Drama':[
+    ['cine_8','Declaración de amor','❤️','!amor',15,0],
+    ['cine_9','Ruptura','💔','!ruptura',15,0],
+    ['cine_13','Traición','🗡️','!traicion',15,0],
+    ['cine_11','Mentira','🤥','!mentira',10,0],
+    ['cine_15','Flashback','⏪','!flashback',15,0]
   ]
-];
-const initial = {counters:CINEMA_COUNTERS.map((v,i)=>({id:i<6?'terror_'+(i+1):'cine_'+(i+1),name:v[0],emoji:v[1],command:v[2],cooldown:v[3],goal:v[4],count:0,lastHitAt:0})),activeWidgetId:'terror_1',settings:{theme:'violet',obsBg:'transparent',cardBg:'solid',autoHideSec:8,twitchChannel:'',twitchAutoShow:true},history:[],undoStack:[],previous:null};
+};
+const CINEMA_COUNTERS=Object.values(COUNTER_GROUPS).flat();
+const GROUP_BY_ID=Object.fromEntries(Object.entries(COUNTER_GROUPS).flatMap(([name,list])=>list.map(v=>[v[0],name])));
+// Counters of the first list of 30 that are no longer included, and default names that changed.
+const PRESET_VERSION=2;
+const RETIRED={cine_14:'Secreto revelado',cine_16:'Sueño o pesadilla',cine_17:'Llamada interrumpida',cine_20:'Aparece un fantasma',cine_22:'Ataque zombi',cine_27:'Llega la policía',cine_28:'Brindis',cine_29:'Pista descubierta'};
+const RENAMED={terror_2:['Susto / Jumpscare','Susto'],cine_21:['Aparece un monstruo','Aparece el monstruo'],cine_26:['Persecución en coche','Persecución'],cine_9:['Ruptura sentimental','Ruptura'],cine_11:['Mentira evidente','Mentira']};
+const COMMAND_ALIASES={'!fantasma':'!monstruo','!zombi':'!monstruo'};
+const initial = {counters:CINEMA_COUNTERS.map(([id,name,emoji,command,cooldown,goal])=>({id,name,emoji,command,cooldown,goal,count:0,lastHitAt:0})),activeWidgetId:'terror_1',settings:{theme:'violet',obsBg:'transparent',cardBg:'solid',autoHideSec:8,twitchChannel:'',twitchAutoShow:true},history:[],undoStack:[],previous:null,presetVersion:PRESET_VERSION};
 const clone = value => JSON.parse(JSON.stringify(value));
 const number = (value,min,max,fallback=0) => Number.isFinite(Number(value)) ? Math.min(max,Math.max(min,Math.floor(Number(value)))) : fallback;
 const text = (value,max=80) => typeof value === 'string' ? value.replace(/[\u0000-\u001f\u007f]/g,'').slice(0,max) : '';
@@ -294,8 +127,9 @@ function sanitize(raw) {
   const cleanUndo=list=>(Array.isArray(list)?list:[]).slice(-100).filter(u=>u && ids.has(u.counterId)).map(u=>({counterId:u.counterId,prevCount:number(u.prevCount,0,999999999),prevActiveWidgetId:ids.has(u.prevActiveWidgetId)?u.prevActiveWidgetId:null,historyId:text(u.historyId,80)}));
   const history=cleanHistory(raw.history),undoStack=cleanUndo(raw.undoStack),past=raw.previous,counts=past&&typeof past.counts==='object'&&past.counts||{};
   const previous=past?{counts:Object.fromEntries(Object.entries(counts).filter(([id])=>ids.has(id)).map(([id,v])=>[id,number(v,0,999999999)])),history:cleanHistory(past.history),undoStack:cleanUndo(past.undoStack)}:null;
-  // Shortcuts are gone, but Firebase rules already published still require this key.
-  return {counters,activeWidgetId:ids.has(raw.activeWidgetId)?raw.activeWidgetId:null,settings:{theme:Object.hasOwn(THEMES,cfg.theme)?cfg.theme:'violet',obsBg:['transparent','chroma','dark'].includes(cfg.obsBg)?cfg.obsBg:'transparent',cardBg:['solid','soft','none'].includes(cfg.cardBg)?cfg.cardBg:'solid',autoHideSec:number(cfg.autoHideSec,0,3600,8),twitchChannel:text(cfg.twitchChannel,25).replace(/[^a-zA-Z0-9_]/g,'').toLowerCase(),twitchAutoShow:cfg.twitchAutoShow!==false,twitchAuto:cfg.twitchAuto!==false},hotkeys:{removed:true},history,undoStack,previous,cooldownUntil:number(raw.cooldownUntil,0,8640000000000000),lastIncrementAt:number(raw.lastIncrementAt,0,8640000000000000),shownAt:number(raw.shownAt,0,8640000000000000),revision:number(raw.revision,0,Number.MAX_SAFE_INTEGER),writer:text(raw.writer,80),actionId:text(raw.actionId,100),lastEvent:raw.lastEvent && validId(raw.lastEvent.counterId)?{id:text(raw.lastEvent.id,100),counterId:raw.lastEvent.counterId,delta:number(raw.lastEvent.delta,-1,1),celebrate:raw.lastEvent.celebrate===true}:null};
+  // Shortcuts and the global cooldown are gone, but Firebase rules already published still require
+  // hotkeys, cooldownUntil and lastIncrementAt, and accept a write that leaves the last two unchanged.
+  return {counters,activeWidgetId:ids.has(raw.activeWidgetId)?raw.activeWidgetId:null,settings:{theme:Object.hasOwn(THEMES,cfg.theme)?cfg.theme:'violet',obsBg:['transparent','chroma','dark'].includes(cfg.obsBg)?cfg.obsBg:'transparent',cardBg:['solid','soft','none'].includes(cfg.cardBg)?cfg.cardBg:'solid',autoHideSec:number(cfg.autoHideSec,0,3600,8),twitchChannel:text(cfg.twitchChannel,25).replace(/[^a-zA-Z0-9_]/g,'').toLowerCase(),twitchAutoShow:cfg.twitchAutoShow!==false,twitchAuto:cfg.twitchAuto!==false},hotkeys:{removed:true},presetVersion:number(raw.presetVersion,0,1000),history,undoStack,previous,cooldownUntil:number(raw.cooldownUntil,0,8640000000000000),lastIncrementAt:number(raw.lastIncrementAt,0,8640000000000000),shownAt:number(raw.shownAt,0,8640000000000000),summaryUntil:number(raw.summaryUntil,0,8640000000000000),revision:number(raw.revision,0,Number.MAX_SAFE_INTEGER),writer:text(raw.writer,80),actionId:text(raw.actionId,100),lastEvent:raw.lastEvent && validId(raw.lastEvent.counterId)?{id:text(raw.lastEvent.id,100),counterId:raw.lastEvent.counterId,delta:number(raw.lastEvent.delta,-1,1),celebrate:raw.lastEvent.celebrate===true}:null};
 }
 let state=sanitize(initial),channel=null,cloud=null,cloudMode=false,cloudBusy=false,offset=0,editId=null,lastWidget='',lastEvent='',toastTimer=0,disposed=false;
 let saveFailure=false;
@@ -303,8 +137,20 @@ let ticker=0;
 function toast(message){$('toast').textContent=message;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,5000);}
 function readLocal(){try{const value=localStorage.getItem(STATE_KEY);return value?sanitize(JSON.parse(value)):null;}catch{return null;}}
 state=readLocal()||state;
+// Sessions saved with the first list keep every counter and number. Retired counters at zero are only switched off.
+function migratePreset(value){
+  if(value.presetVersion>=PRESET_VERSION)return false;
+  for(const c of value.counters){
+    if(RETIRED[c.id]===c.name&&c.count===0)c.enabled=false;
+    if(RENAMED[c.id]?.[0]===c.name)c.name=RENAMED[c.id][1];
+  }
+  if(!value.counters.find(c=>c.id===value.activeWidgetId)?.enabled)value.activeWidgetId=null;
+  value.presetVersion=PRESET_VERSION;value.revision++;
+  return true;
+}
 function now(){return Date.now()+offset;}
 function persist(){try{localStorage.setItem(STATE_KEY,JSON.stringify(state));}catch{if(!saveFailure){saveFailure=true;toast('Almacenamiento no disponible. Exporta el preset para conservar la sesión.');}}}
+if(migratePreset(state))persist();
 function applyState(next,broadcast=false){state=sanitize(next);persist();render();if(broadcast)channel?.postMessage({type:'state',state});}
 let confirmationResolve=null;
 function askConfirmation(message){
@@ -354,23 +200,34 @@ $('transferImport').onclick=async()=>{
 function freshId(){return 'e_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,10);}
 function themeName(value){const key=value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();return Object.hasOwn(THEMES,key)?key:Object.hasOwn(THEME_ALIASES,key)?THEME_ALIASES[key]:'';}
 function hasFilmData(value){return value.history.length>0||value.counters.some(c=>c.count>0);}
+// Each counter only blocks its own additions. A hit dated in the future (clock moved back) does not block.
+function waitLeft(c,stamp){return c.lastHitAt>stamp+1000?0:Math.max(0,c.lastHitAt+c.cooldown*1000-stamp);}
 function reduce(current,action,stamp){
   const next=clone(current);const c=next.counters.find(item=>item.id===action.id);
   if(action.type==='hit'){
-    if(!c || (action.delta>0 && stamp<next.cooldownUntil)) return null;
+    if(!c || (action.delta>0 && waitLeft(c,stamp)>0)) return null;
     const value=number(c.count+action.delta,0,999999999);if(value===c.count)return null;
     next.undoStack.push({counterId:c.id,prevCount:c.count,prevActiveWidgetId:next.activeWidgetId,historyId:action.token});
     const previous=c.count;c.count=value;
-    if(action.delta>0){c.lastHitAt=stamp;next.lastIncrementAt=stamp;next.cooldownUntil=stamp+c.cooldown*1000;}
-    if(action.source!=='twitch'||next.settings.twitchAutoShow){next.activeWidgetId=c.id;next.shownAt=stamp;}
+    if(action.delta>0)c.lastHitAt=stamp;
+    if(action.source!=='twitch'||next.settings.twitchAutoShow){next.activeWidgetId=c.id;next.shownAt=stamp;next.summaryUntil=0;}
     next.history.push({id:action.token,counterId:c.id,name:c.name,emoji:c.emoji,delta:action.delta,newValue:value,time:new Date(stamp).toLocaleTimeString('es-ES'),source:action.source||'manual'});
     next.lastEvent={id:action.token,counterId:c.id,delta:action.delta,celebrate:action.delta>0 && ([10,25,50,100,250,500].includes(value)||(c.goal>0&&previous<c.goal&&value>=c.goal))};
-  }else if(action.type==='show'){if(!c)return null;next.activeWidgetId=c.id;next.shownAt=stamp;}
-  else if(action.type==='hide'){next.activeWidgetId=null;}
+  }else if(action.type==='show'){if(!c)return null;next.activeWidgetId=c.id;next.shownAt=stamp;next.summaryUntil=0;}
+  else if(action.type==='summary'){
+    // In chat, repeating the command takes the summary off the screen.
+    if(action.source==='twitch'&&stamp<next.summaryUntil)next.summaryUntil=0;
+    else if(next.counters.some(item=>item.count>0))next.summaryUntil=stamp+SUMMARY_MS;
+    else return null;
+  }
+  else if(action.type==='hide'){next.activeWidgetId=null;next.summaryUntil=0;}
   else if(action.type==='undo'){
     const u=next.undoStack.pop();if(!u)return null;const target=next.counters.find(item=>item.id===u.counterId);if(!target)return null;
     target.count=u.prevCount;next.activeWidgetId=u.prevActiveWidgetId;next.shownAt=stamp;next.history=next.history.filter(h=>h.id!==u.historyId);next.lastEvent=null;
-  }else if(action.type==='enable'){if(!c)return null;c.enabled=action.enabled;if(!c.enabled&&next.activeWidgetId===c.id)next.activeWidgetId=null;}
+  }else if(action.type==='enable'){
+    for(const item of next.counters)if(action.ids.includes(item.id))item.enabled=action.enabled;
+    if(!next.counters.find(item=>item.id===next.activeWidgetId)?.enabled)next.activeWidgetId=null;
+  }
   else if(action.type==='settings'){Object.assign(next.settings,action.patch);}
   else if(action.type==='theme'){
     const names=Object.keys(THEMES),theme=action.theme||names[(names.indexOf(next.settings.theme)+1)%names.length];
@@ -392,11 +249,9 @@ function reduce(current,action,stamp){
     if(!target||(action.type==='reset'&&!hasFilmData(current)))return null;
     next.previous=hasFilmData(current)?{counts:Object.fromEntries(current.counters.map(item=>[item.id,item.count])),history:current.history,undoStack:current.undoStack}:null;
     next.counters.forEach(item=>{item.count=target.counts[item.id]||0;item.lastHitAt=0;});
-    next.history=target.history;next.undoStack=target.undoStack;next.lastEvent=null;next.shownAt=stamp;
-    // Firebase rules only let a hit change the cooldown.
-    if(!cloudMode){next.cooldownUntil=0;next.lastIncrementAt=0;}
+    next.history=target.history;next.undoStack=target.undoStack;next.lastEvent=null;next.shownAt=stamp;next.summaryUntil=0;
   }
-  else if(action.type==='import'){const imported=sanitize(action.value);Object.assign(next,imported);next.cooldownUntil=current.cooldownUntil;next.lastIncrementAt=current.lastIncrementAt;next.shownAt=stamp;next.lastEvent=null;}
+  else if(action.type==='import'){const imported=sanitize(action.value);Object.assign(next,imported);next.cooldownUntil=current.cooldownUntil;next.lastIncrementAt=current.lastIncrementAt;next.summaryUntil=0;next.presetVersion=PRESET_VERSION;next.shownAt=stamp;next.lastEvent=null;}
   else return null;
   next.history=next.history.slice(-200);next.undoStack=next.undoStack.slice(-100);next.revision=current.revision+1;next.writer=CLIENT;next.actionId=action.token;
   return sanitize(next);
@@ -409,9 +264,9 @@ async function dispatch(action){
     if(cloudMode){
       if(!cloud?.connected||!cloud.ready||cloudBusy)throw Error('Espera a que la sala esté conectada y termine la acción pendiente.');
       cloudBusy=true;
-      try{const result=await cloud.api.runTransaction(cloud.ref,value=>{if(!value)return;return reduce(normalizeRemote(value),action,now())||undefined;},{applyLocally:false});if(!result.committed){if(action.source!=='twitch')toast('Acción bloqueada por cooldown o sin cambios.');return false;}return true;}finally{cloudBusy=false;}
+      try{const result=await cloud.api.runTransaction(cloud.ref,value=>{if(!value)return;return reduce(normalizeRemote(value),action,now())||undefined;},{applyLocally:false});if(!result.committed){if(action.source!=='twitch')toast('Ese contador está en espera o no hay cambios.');return false;}return true;}finally{cloudBusy=false;}
     }
-    const execute=()=>{const latest=readLocal();if(latest)state=latest;const next=reduce(state,action,Date.now());if(!next){if(action.source!=='twitch')toast('Cooldown activo o sin cambios.');return false;}applyState(next,true);return true;};
+    const execute=()=>{const latest=readLocal();if(latest)state=latest;const next=reduce(state,action,Date.now());if(!next){if(action.source!=='twitch')toast('Ese contador está en espera o no hay cambios.');return false;}applyState(next,true);return true;};
     if(navigator.locks)return await navigator.locks.request(STATE_KEY,execute);
     const pending=localQueue.then(execute);localQueue=pending.catch(()=>{});return await pending;
   }catch(error){toast(error.message||'No se pudo completar la acción.');return false;}
@@ -426,7 +281,16 @@ function button(label,fn,cls=''){const node=el('button',cls,label);node.type='bu
 function createOverlay(){const node=el('div','overlay hidden');node.innerHTML='<div class="obs-top"><span class="obs-emoji"></span><span class="obs-name"></span><span class="obs-count"></span></div><div class="goal-wrap"><div class="goal-line"><span>OBJECTIF</span><span class="goal-label"></span></div><div class="track"><div class="fill"></div></div></div><div class="cooldown"><span class="cool-label"></span><span class="cool-time"></span></div><div class="cool-track"><div class="cool-fill"></div></div>';
 node.querySelector('.goal-line span').textContent='META';return node;}
 const overlay=createOverlay();(isOBS?$('obsRoot'):$('preview')).append(overlay);
+const recap=el('div','overlay recap hidden');overlay.after(recap);
 if(isOBS)document.body.classList.add('obs-mode');
+function renderRecap(){
+  const items=state.counters.filter(c=>c.count>0).sort((a,b)=>b.count-a.count),head=el('div','recap-head');
+  head.append(el('span','','Resumen de la película'),el('span','recap-total','Total '+items.reduce((sum,c)=>sum+c.count,0)));
+  // Names while they fit in 600 × 240; otherwise only emoji and number.
+  const list=el('div','recap-list'+(items.length>35?' chips tiny':items.length>10?' chips':''));
+  for(const c of items){const item=el('div','recap-item');item.append(el('span','',c.emoji),el('span','recap-name',c.name),el('b','',String(c.count)));list.append(item);}
+  recap.replaceChildren(head,list);
+}
 // Settings are clicked, never typed: OBS "Interactuar" handles dropdown lists badly.
 const CHOICES={
   cardBg:[['solid','Con fondo'],['soft','Semitransparente'],['none','Solo texto']],
@@ -449,22 +313,37 @@ function addStepper(id,step,label){
   minus.setAttribute('aria-label','Bajar '+label);plus.setAttribute('aria-label','Subir '+label);box.append(minus,input,plus);
 }
 const active=()=>state.counters.filter(c=>c.enabled);
-function renderPicker(){const root=$('picker');if(!root)return;const focus=document.activeElement?.dataset.id;root.replaceChildren();for(const c of state.counters){const label=el('label','pick'),box=el('input');box.type='checkbox';box.checked=c.enabled;box.dataset.id=c.id;box.addEventListener('change',()=>dispatch({type:'enable',id:c.id,enabled:box.checked}));label.append(box,el('span','',c.emoji+' '+c.name+' '),el('code','',c.command));root.append(label);if(focus===c.id)box.focus({preventScroll:true});}}
+const groupOf=c=>GROUP_BY_ID[c.id]||(RETIRED[c.id]===c.name?'Antiguos':'Propios del canal');
+function renderPicker(){
+  const root=$('picker');if(!root)return;
+  const focus=document.activeElement?.dataset.id,setEnabled=(ids,enabled)=>dispatch({type:'enable',ids,enabled});
+  root.replaceChildren();
+  for(const name of [...Object.keys(COUNTER_GROUPS),'Propios del canal','Antiguos']){
+    const items=state.counters.filter(c=>groupOf(c)===name);if(!items.length)continue;
+    const on=items.filter(c=>c.enabled).length,all=on===items.length,group=el('div','pick-group'),list=el('div','pick-list');
+    const toggle=button(name+' · '+on+' de '+items.length,()=>setEnabled(items.map(c=>c.id),!all));
+    toggle.dataset.id='group:'+name;toggle.setAttribute('aria-pressed',all?'true':on?'mixed':'false');
+    for(const c of items){const label=el('label','pick'),box=el('input');box.type='checkbox';box.checked=c.enabled;box.dataset.id=c.id;box.addEventListener('change',()=>setEnabled([c.id],box.checked));const words=el('span','',c.emoji+' '+c.name+' ');words.append(el('code','',c.command));label.append(box,words);list.append(label);}
+    group.append(toggle,list);root.append(group);
+  }
+  if(focus)[...root.querySelectorAll('[data-id]')].find(node=>node.dataset.id===focus)?.focus({preventScroll:true});
+}
 function render(){
   const cards=$('cards');cards.replaceChildren();
-  for(const c of active()){const card=el('article','card'+(state.activeWidgetId===c.id?' selected':''));const head=el('div','card-head');head.append(el('span','emoji',c.emoji),el('span','counter-name',c.name),button('⚙',()=>openEditor(c.id)));head.lastChild.setAttribute('aria-label','Editar '+c.name);card.append(head,el('div','value',String(c.count)));const controls=el('div','count-controls');controls.append(button('−',()=>dispatch({type:'hit',id:c.id,delta:-1})),button('+1',()=>dispatch({type:'hit',id:c.id,delta:1}),'primary'),button(state.activeWidgetId===c.id?'En OBS':'Mostrar',()=>dispatch({type:'show',id:c.id})));controls.children[0].setAttribute('aria-label','Restar a '+c.name);controls.children[1].setAttribute('aria-label','Sumar a '+c.name);card.append(controls,el('small','',`${c.command||'Sin comando'} · ${c.cooldown}s${c.goal?' · Meta '+c.goal:''}`));cards.append(card);}
+  for(const c of active()){const card=el('article','card'+(state.activeWidgetId===c.id?' selected':''));const head=el('div','card-head');head.append(el('span','emoji',c.emoji),el('span','counter-name',c.name),button('⚙',()=>openEditor(c.id)));head.lastChild.setAttribute('aria-label','Editar '+c.name);card.append(head,el('div','value',String(c.count)));const controls=el('div','count-controls');controls.append(button('−',()=>dispatch({type:'hit',id:c.id,delta:-1})),button('+1',()=>dispatch({type:'hit',id:c.id,delta:1}),'primary'),button(state.activeWidgetId===c.id?'En OBS':'Mostrar',()=>dispatch({type:'show',id:c.id})));controls.children[0].setAttribute('aria-label','Restar a '+c.name);controls.children[1].setAttribute('aria-label','Sumar a '+c.name);card.append(controls,el('small','',`${c.command||'Sin comando'} · ${c.cooldown}s${c.goal?' · Meta '+c.goal:''}`));const wait=el('small');wait.dataset.wait=c.id;wait.style.minHeight='20px';card.append(wait);cards.append(card);}
   if(!state.counters.length)cards.append(el('p','muted','Crea tu primer contador.'));
   if(document.activeElement!==$('twitchChannel'))$('twitchChannel').value=state.settings.twitchChannel;
   renderChoices();
   $('twitchAutoShow').checked=state.settings.twitchAutoShow;
-  $('undo').disabled=!state.undoStack.length;$('newFilm').disabled=!hasFilmData(state);$('recoverFilm').disabled=!state.previous;
+  $('undo').disabled=!state.undoStack.length;$('showSummary').disabled=!state.counters.some(c=>c.count>0);$('newFilm').disabled=!hasFilmData(state);$('recoverFilm').disabled=!state.previous;
   $('history').replaceChildren();for(const h of [...state.history].reverse()){const li=el('li');li.append(el('time','',h.time),el('span','event',h.emoji+' '+h.name+' · '+h.source),el('b','',(h.delta>0?'+':'')+h.delta+' → '+h.newValue));$('history').append(li);}if(!state.history.length)$('history').append(el('li','muted','Los cambios aparecerán aquí.'));
   $('themes').querySelectorAll('button').forEach(tile=>tile.setAttribute('aria-pressed',String(tile.dataset.theme===state.settings.theme)));
   renderPicker();renderOverlay();
 }
 function renderOverlay(){
   const c=state.counters.find(item=>item.id===state.activeWidgetId);
-  overlay.classList.remove('violet','cyan','amber','minimal','card-solid','card-soft','card-none');overlay.classList.add(state.settings.theme,'card-'+state.settings.cardBg);
+  for(const node of [overlay,recap]){node.classList.remove('violet','cyan','amber','minimal','card-solid','card-soft','card-none');node.classList.add(state.settings.theme,'card-'+state.settings.cardBg);}
+  renderRecap();
   if(isOBS){document.body.classList.toggle('chroma',state.settings.obsBg==='chroma');document.body.classList.toggle('dark-bg',state.settings.obsBg==='dark');}
   if(c){overlay.querySelector('.obs-emoji').textContent=c.emoji;overlay.querySelector('.obs-name').textContent=c.name;overlay.querySelector('.obs-count').textContent=c.count;overlay.querySelector('.goal-wrap').hidden=!c.goal;overlay.querySelector('.goal-label').textContent=c.count+' / '+c.goal;overlay.querySelector('.fill').style.width=(c.goal?Math.min(100,c.count/c.goal*100):0)+'%';
     if(lastWidget!==c.id){overlay.classList.remove('enter');void overlay.offsetWidth;overlay.classList.add('enter');}lastWidget=c.id;
@@ -473,33 +352,37 @@ function renderOverlay(){
 }
 function tick(){
   clearTimeout(ticker);ticker=0;
-  const time=now(),c=state.counters.find(item=>item.id===state.activeWidgetId),left=Math.max(0,state.cooldownUntil-time);
+  const time=now(),c=state.counters.find(item=>item.id===state.activeWidgetId),left=c?waitLeft(c,time):0;
   // With auto-hide on, nothing shows until the first event (shownAt is 0 on a new session).
-  const hidden=!c||(state.settings.autoHideSec>0&&time>=state.shownAt+state.settings.autoHideSec*1000);
-  overlay.classList.toggle('hidden',hidden);overlay.classList.toggle('idle',!left);$('visibility').textContent=hidden?'Oculto':'En pantalla';
-  overlay.querySelector('.cool-label').textContent=left?'COOLDOWN GLOBAL':'LISTO PARA EL SIGUIENTE MOMENTO';overlay.querySelector('.cool-time').textContent=left?(left/1000).toFixed(1)+'s':'';
-  const duration=state.cooldownUntil-state.lastIncrementAt;overlay.querySelector('.cool-fill').style.transform='scaleX('+(duration>0?Math.min(1,left/duration):0)+')';$('globalCooldown').textContent=left?'Bloqueo global · '+Math.ceil(left/1000)+'s':'';
+  const summaryOn=time<state.summaryUntil;recap.classList.toggle('hidden',!summaryOn);
+  const hidden=summaryOn||!c||(state.settings.autoHideSec>0&&time>=state.shownAt+state.settings.autoHideSec*1000);
+  overlay.classList.toggle('hidden',hidden);overlay.classList.toggle('idle',!left);$('visibility').textContent=summaryOn?'Resumen':hidden?'Oculto':'En pantalla';
+  overlay.querySelector('.cool-label').textContent=left?'EN ESPERA':'LISTO PARA EL SIGUIENTE MOMENTO';overlay.querySelector('.cool-time').textContent=left?(left/1000).toFixed(1)+'s':'';
+  const duration=c?c.cooldown*1000:0;overlay.querySelector('.cool-fill').style.transform='scaleX('+(duration>0?Math.min(1,left/duration):0)+')';
+  let waiting=left>0;
+  for(const node of $('cards').querySelectorAll('[data-wait]')){const item=state.counters.find(x=>x.id===node.dataset.wait),rest=item?waitLeft(item,time):0;node.textContent=rest?'En espera · '+Math.ceil(rest/1000)+'s':'';waiting=waiting||rest>0;}
   // Defensive cleanup also covers reduced motion and interrupted animations.
   overlay.querySelectorAll('.float,.particle').forEach(node=>{if(!node.dataset.created)node.dataset.created=time;else if(time-Number(node.dataset.created)>1200)node.remove();});
-  const hideAt=c&&state.settings.autoHideSec>0&&state.shownAt>0?state.shownAt+state.settings.autoHideSec*1000:0;
-  if(left>0||overlay.querySelector('.float,.particle'))ticker=setTimeout(tick,100);
+  const hideAt=summaryOn?state.summaryUntil:c&&state.settings.autoHideSec>0&&state.shownAt>0?state.shownAt+state.settings.autoHideSec*1000:0;
+  if(waiting||overlay.querySelector('.float,.particle'))ticker=setTimeout(tick,100);
   else if(hideAt>time)ticker=setTimeout(tick,Math.min(2147483647,hideAt-time+5));
 }
 function togglePanel(){document.body.classList.toggle('panel-open');document.activeElement?.blur();window.scrollTo(0,0);}
 function openEditor(id=null){editId=id;const c=state.counters.find(item=>item.id===id)||{name:'',emoji:'🎬',count:0,cooldown:15,goal:0,command:''};for(const [field,key] of [['counterName','name'],['counterEmoji','emoji'],['counterCount','count'],['counterCooldown','cooldown'],['counterGoal','goal'],['counterCommand','command']])$(field).value=c[key];$('deleteCounter').hidden=!id;$('editTitle').textContent=id?'Editar contador':'Nuevo contador';$('editor').showModal();}
-$('editForm').addEventListener('submit',async e=>{e.preventDefault();const id=editId||freshId(),existing=state.counters.find(c=>c.id===id);const counter={id,name:text($('counterName').value.trim()),emoji:text($('counterEmoji').value,24),count:number($('counterCount').value,0,999999999),cooldown:number($('counterCooldown').value,0,3600),goal:number($('counterGoal').value,0,999999999),command:command($('counterCommand').value),lastHitAt:existing?.lastHitAt||0,enabled:existing?.enabled!==false};if(!counter.name)return toast('Introduce un nombre.');if([NEW_FILM,RECOVER_FILM,THEME_COMMAND].includes(counter.command))return toast('Ese comando está reservado para cambiar de película o de tema.');if(state.counters.some(c=>c.id!==id&&c.command&&c.command===counter.command))return toast('El comando ya está asignado.');if(await dispatch({type:'edit',id,counter}))$('editor').close();});
-addStepper('counterCount',1,'valor');addStepper('counterCooldown',5,'cooldown');addStepper('counterGoal',1,'meta');
-for(const emoji of [...new Set([...CINEMA_COUNTERS.map(v=>v[1]),'🎬','🔥','😂','🩸','🔪','🍿'])])$('emojis').append(button(emoji,()=>{$('counterEmoji').value=emoji;}));
+$('editForm').addEventListener('submit',async e=>{e.preventDefault();const id=editId||freshId(),existing=state.counters.find(c=>c.id===id);const counter={id,name:text($('counterName').value.trim()),emoji:text($('counterEmoji').value,24),count:number($('counterCount').value,0,999999999),cooldown:number($('counterCooldown').value,0,3600),goal:number($('counterGoal').value,0,999999999),command:command($('counterCommand').value),lastHitAt:existing?.lastHitAt||0,enabled:existing?.enabled!==false};if(!counter.name)return toast('Introduce un nombre.');if([NEW_FILM,RECOVER_FILM,THEME_COMMAND,SUMMARY_COMMAND].includes(counter.command))return toast('Ese comando está reservado para la película o el tema.');if(state.counters.some(c=>c.id!==id&&c.command&&c.command===counter.command))return toast('El comando ya está asignado.');if(await dispatch({type:'edit',id,counter}))$('editor').close();});
+addStepper('counterCount',1,'valor');addStepper('counterCooldown',5,'espera');addStepper('counterGoal',1,'meta');
+for(const emoji of [...new Set([...CINEMA_COUNTERS.map(v=>v[2]),'🎬','🔥','😂','🩸','🔪','🍿'])])$('emojis').append(button(emoji,()=>{$('counterEmoji').value=emoji;}));
 $('cancelEdit').onclick=()=>$('editor').close();$('deleteCounter').onclick=async()=>{if(await askConfirmation('¿Eliminar este contador?')&&await dispatch({type:'delete',id:editId}))$('editor').close();};
 $('add').onclick=()=>openEditor();$('hide').onclick=()=>dispatch({type:'hide'});$('undo').onclick=()=>dispatch({type:'undo'});$('show').onclick=()=>dispatch({type:'show',id:state.activeWidgetId||active()[0]?.id});
-const cinemaPresetButton=button('Cargar 30 de cine y series',async()=>{
-  if(await askConfirmation('¿Cargar los 30 contadores? Reemplaza la sesión y los ajustes actuales. Exporta primero si quieres conservarlos.'))dispatch({type:'import',value:clone(initial)});
+const cinemaPresetButton=button('Cargar los de serie',async()=>{
+  if(await askConfirmation('¿Cargar los contadores de serie? Reemplaza tus contadores, la sesión y los ajustes actuales. Exporta primero si quieres conservarlos.'))dispatch({type:'import',value:clone(initial)});
 });
 $('import').before(cinemaPresetButton);
 for(const [id,name] of Object.entries(THEMES)){
   const tile=button('',()=>dispatch({type:'theme',theme:id}),'theme-tile '+id);tile.dataset.theme=id;
   tile.append(el('span','','💀'),el('span','',name),el('b','','3'));$('themes').append(tile);
 }
+$('showSummary').onclick=async()=>{if(await dispatch({type:'summary'})&&isOBS)togglePanel();};
 $('newFilm').onclick=async()=>{if(await dispatch({type:'reset'}))toast('Contadores a cero. Puedes recuperar la película anterior.');};
 $('recoverFilm').onclick=async()=>{if(await dispatch({type:'recover'}))toast('Película anterior recuperada.');};
 $('twitchAutoShow').addEventListener('change',()=>dispatch({type:'settings',patch:{twitchAutoShow:$('twitchAutoShow').checked}}));
@@ -522,13 +405,13 @@ function stopTwitch(){twitchWanted=false;generation++;clearTimeout(retryTimer);c
 function scheduleTwitch(gen){if(gen!==generation||!twitchWanted)return;clearInterval(heartbeat);clearTimeout(retryTimer);const delay=Math.min(60000,1000*2**Math.min(attempt++,6))+Math.random()*1000;twitchStatus('Reintento en '+Math.ceil(delay/1000)+'s');retryTimer=setTimeout(()=>openTwitch(gen),delay);}
 function openTwitch(gen){if(gen!==generation||!twitchWanted)return;twitchStatus('Conectando…');try{socket=new WebSocket('wss://irc-ws.chat.twitch.tv:443');}catch{scheduleTwitch(gen);return;}const ws=socket;
   ws.onopen=()=>{if(gen!==generation)return;lastMessageAt=Date.now();ws.send('CAP REQ :twitch.tv/tags twitch.tv/commands\r\n');ws.send('PASS SCHMOOPIIE\r\n');ws.send('NICK justinfan'+Math.floor(100000+Math.random()*900000)+'\r\n');ws.send('JOIN #'+twitchRoom+'\r\n');clearInterval(heartbeat);heartbeat=setInterval(()=>{if(Date.now()-lastMessageAt>90000){ws.close();return;}if(ws.readyState===1)ws.send('PING :streamcounter\r\n');},25000);};
-  ws.onmessage=e=>{if(gen!==generation||typeof e.data!=='string')return;lastMessageAt=Date.now();for(const line of e.data.split('\r\n')){if(line.startsWith('PING')){ws.send('PONG'+line.slice(4)+'\r\n');continue;}if(line.includes(' 366 ')||line.includes(' JOIN #'+twitchRoom)){attempt=0;twitchStatus('Conectado',true);}if(line.includes(' RECONNECT')){ws.close();continue;}const match=line.match(/^(?:@([^ ]+) )?:[^ ]+ PRIVMSG #([a-zA-Z0-9_]+) :(.+)$/);if(!match||match[2].toLowerCase()!==twitchRoom)continue;const tags=Object.fromEntries((match[1]||'').split(';').map(v=>{const i=v.indexOf('=');return [v.slice(0,i),v.slice(i+1)];}));if(tags.id){if(seenMessages.has(tags.id))continue;seenMessages.add(tags.id);if(seenMessages.size>500)seenMessages.delete(seenMessages.values().next().value);}if(tags.mod!=='1'&&!/(^|,)broadcaster\//.test(tags.badges||''))continue;const [word,arg]=match[3].trim().toLowerCase().split(/\s+/);if(word===NEW_FILM||word===RECOVER_FILM){dispatch({type:word===NEW_FILM?'reset':'recover',source:'twitch'});continue;}if(word===THEME_COMMAND){const theme=arg&&themeName(arg);if(!arg||theme)dispatch({type:'theme',theme,source:'twitch'});continue;}const counter=active().find(c=>c.command&&c.command===word);if(counter)dispatch({type:'hit',id:counter.id,delta:arg==='-1'?-1:1,source:'twitch'});}};
+  ws.onmessage=e=>{if(gen!==generation||typeof e.data!=='string')return;lastMessageAt=Date.now();for(const line of e.data.split('\r\n')){if(line.startsWith('PING')){ws.send('PONG'+line.slice(4)+'\r\n');continue;}if(line.includes(' 366 ')||line.includes(' JOIN #'+twitchRoom)){attempt=0;twitchStatus('Conectado',true);}if(line.includes(' RECONNECT')){ws.close();continue;}const match=line.match(/^(?:@([^ ]+) )?:[^ ]+ PRIVMSG #([a-zA-Z0-9_]+) :(.+)$/);if(!match||match[2].toLowerCase()!==twitchRoom)continue;const tags=Object.fromEntries((match[1]||'').split(';').map(v=>{const i=v.indexOf('=');return [v.slice(0,i),v.slice(i+1)];}));if(tags.id){if(seenMessages.has(tags.id))continue;seenMessages.add(tags.id);if(seenMessages.size>500)seenMessages.delete(seenMessages.values().next().value);}if(tags.mod!=='1'&&!/(^|,)broadcaster\//.test(tags.badges||''))continue;const [word,arg]=match[3].trim().toLowerCase().split(/\s+/);if(word===NEW_FILM||word===RECOVER_FILM){dispatch({type:word===NEW_FILM?'reset':'recover',source:'twitch'});continue;}if(word===SUMMARY_COMMAND){dispatch({type:'summary',source:'twitch'});continue;}if(word===THEME_COMMAND){const theme=arg&&themeName(arg);if(!arg||theme)dispatch({type:'theme',theme,source:'twitch'});continue;}const byCommand=name=>active().find(c=>c.command&&c.command===name),counter=byCommand(word)||byCommand(COMMAND_ALIASES[word]);if(counter)dispatch({type:'hit',id:counter.id,delta:arg==='-1'?-1:1,source:'twitch'});}};
   ws.onerror=()=>ws.close();ws.onclose=()=>{if(gen===generation)scheduleTwitch(gen);};
 }
 $('connectTwitch').onclick=async()=>{if(isOBS&&cloudMode)return toast('Conecta Twitch desde el panel del streamer.');const name=$('twitchChannel').value.trim().toLowerCase().replace(/^#/,'');if(!/^[a-z0-9_]{1,25}$/.test(name))return toast('Nombre de canal no válido.');if(!await dispatch({type:'settings',patch:{twitchChannel:name,twitchAuto:true}}))return;startTwitch(name);};$('disconnectTwitch').onclick=()=>{stopTwitch();dispatch({type:'settings',patch:{twitchAuto:false}});};
 function startTwitch(name){stopTwitch();twitchRoom=name;twitchWanted=true;attempt=0;openTwitch(generation);}
 // Firebase permissions are enforced server-side. No credential appears in presets or URLs.
-const rules={rules:{'.read':false,'.write':false,roomAccess:{'$room':{'$uid':{'.read':'auth != null && auth.uid === $uid','.write':false}}},rooms:{'$room':{'.read':"auth != null && root.child('roomAccess').child($room).child(auth.uid).child('read').val() === true",'.write':"auth != null && root.child('roomAccess').child($room).child(auth.uid).child('write').val() === true",'.validate':"newData.hasChildren(['settings','hotkeys','revision','cooldownUntil','lastIncrementAt']) && newData.child('revision').isNumber() && ((!data.exists() && newData.child('revision').val() === 0) || newData.child('revision').val() === data.child('revision').val() + 1) && newData.child('cooldownUntil').isNumber() && newData.child('lastIncrementAt').isNumber() && (!data.exists() || (newData.child('lastIncrementAt').val() === data.child('lastIncrementAt').val() && newData.child('cooldownUntil').val() === data.child('cooldownUntil').val()) || (now >= data.child('cooldownUntil').val() && newData.child('lastIncrementAt').val() >= now - 10000 && newData.child('lastIncrementAt').val() <= now + 10000 && newData.child('cooldownUntil').val() >= newData.child('lastIncrementAt').val() && newData.child('cooldownUntil').val() <= now + 3610000))",counters:{'.validate':'newData.numChildren() <= 60','$index':{'.validate':"newData.hasChildren(['id','name','count','cooldown','goal'])",name:{'.validate':'newData.isString() && newData.val().length <= 80'},count:{'.validate':'newData.isNumber() && newData.val() >= 0 && newData.val() <= 999999999'},cooldown:{'.validate':'newData.isNumber() && newData.val() >= 0 && newData.val() <= 3600'}}}}}}};
+const rules={rules:{'.read':false,'.write':false,roomAccess:{'$room':{'$uid':{'.read':'auth != null && auth.uid === $uid','.write':false}}},rooms:{'$room':{'.read':"auth != null && root.child('roomAccess').child($room).child(auth.uid).child('read').val() === true",'.write':"auth != null && root.child('roomAccess').child($room).child(auth.uid).child('write').val() === true",'.validate':"newData.hasChildren(['settings','hotkeys','revision','cooldownUntil','lastIncrementAt']) && newData.child('revision').isNumber() && ((!data.exists() && newData.child('revision').val() === 0) || newData.child('revision').val() === data.child('revision').val() + 1) && newData.child('cooldownUntil').isNumber() && newData.child('lastIncrementAt').isNumber()",counters:{'.validate':'newData.numChildren() <= 60','$index':{'.validate':"newData.hasChildren(['id','name','count','cooldown','goal'])",name:{'.validate':'newData.isString() && newData.val().length <= 80'},count:{'.validate':'newData.isNumber() && newData.val() >= 0 && newData.val() <= 999999999'},cooldown:{'.validate':'newData.isNumber() && newData.val() >= 0 && newData.val() <= 3600'}}}}}}};
 $('rules').textContent=JSON.stringify(rules,null,2);$('accessExample').textContent=JSON.stringify({roomAccess:{SALA:{UID_STREAMER:{read:true,write:true},UID_MODERADOR:{read:true,write:true},UID_OBS:{read:true,write:false}}}},null,2);
 let firebaseModules=null,cloudGeneration=0;
 async function modules(){if(!firebaseModules)firebaseModules=Promise.all([import('https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js'),import('https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js'),import('https://www.gstatic.com/firebasejs/10.14.1/firebase-database.js')]).catch(error=>{firebaseModules=null;throw error;});return firebaseModules;}
@@ -576,7 +459,7 @@ if(localOBS){
   main.append(advanced); // getElementById only finds attached nodes
   const chat=$('twitchChannel').closest('.box');
   chat.querySelector('.note').textContent='En el chat: !muerte suma y !muerte -1 corrige. Solo el streamer y los moderadores. El canal se vuelve a conectar solo.';
-  simple.append(el('h3','','Contadores que vas a usar'),picker);
+  simple.append(el('h3','','Contadores que vas a usar'),el('p','muted','Haz clic en un grupo para activarlo o quitarlo entero.'),picker);
   // Above the long list of counters, so it is reachable at 600 × 240.
   const look=el('div','box stack');look.append(el('h2','','Aspecto'),$('themeBox'),$('cardBg').parentElement,$('autoHideSec').parentElement);
   main.prepend($('filmBox'),look,chat,simple);
