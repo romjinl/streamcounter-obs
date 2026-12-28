@@ -50,6 +50,8 @@ Todo se maneja desde el chat de Twitch. Solo cuentan los mensajes del streamer y
 
 - `!nuevapeli` pone todos los contadores a cero para la siguiente película.
 
+- `!tema` pasa al siguiente tema de color. `!tema cyan` elige uno: violet, cyan, minimal o amber. También vale en español: violeta, cian, blanco o ámbar.
+
 - `!recuperarpeli` devuelve los números de la película anterior.
 
 La suma inicia el cooldown global. Hasta que termine la cuenta atrás, se bloquean las sumas de todos los contadores.
@@ -74,7 +76,9 @@ Ahí puedes cambiar el nombre, emoji, valor, comando, meta y segundos de cooldow
 
 ## Aspecto y visibilidad
 
-Abre Ajustes del overlay → Apariencia y visibilidad. Elige Violet, Cyan, Minimal o Amber. Usa Fondo OBS Transparente para superponer el contador sobre tu escena.
+Todo se cambia con el ratón, desde Interactuar. Solo hay que escribir el canal de Twitch y, si creas un contador, su nombre y su comando.
+
+Abre Ajustes del overlay → Apariencia y visibilidad. El tema (Violet, Cyan, Minimal o Amber) se elige en los ajustes principales, con una muestra de cada uno, o desde el chat con `!tema`, sin abrir nada en la emisión. Al cambiarlo, el contador aparece unos segundos para que veas el resultado. Usa Fondo de la fuente: Transparente para superponer el contador sobre tu escena.
 
 Tarjeta, también en los ajustes principales, decide qué se ve detrás del texto:
 
@@ -82,9 +86,9 @@ Tarjeta, también en los ajustes principales, decide qué se ve detrás del text
 
 - Semitransparente: se ve la escena a través de la tarjeta.
 
-- Sin fondo (solo texto): solo el emoji, el nombre y el número, con borde negro para que se lean.
+- Solo texto: solo el emoji, el nombre y el número, con borde negro para que se lean.
 
-Entre eventos no se ve nada: el contador aparece cuando alguien escribe un comando y se apaga solo a los 8 segundos. Cambia ese tiempo en Segundos en pantalla tras cada evento, en los ajustes principales. Con 0 se queda siempre visible. Una meta de 0 desactiva la barra. El confeti de metas e hitos no reproduce sonido.
+Entre eventos no se ve nada: el contador aparece cuando alguien escribe un comando y se apaga solo a los 8 segundos. Cambia ese tiempo en Aspecto, en los ajustes. Con Siempre visible no se apaga. Una meta de 0 desactiva la barra. El confeti de metas e hitos no reproduce sonido.
 
 ## Guardar y preparar otra sesión
 
@@ -100,9 +104,9 @@ Los cambios se guardan automáticamente en el almacenamiento del navegador de OB
 
 - No se abren los ajustes. Usa Interactuar (clic derecho en la fuente) y haz clic dentro de esa ventana, no en la vista previa de OBS.
 
-- Se ve un rectángulo negro alrededor del contador. Es la versión anterior: actualiza el archivo y la caché de la fuente. Comprueba también que Fondo OBS esté en Transparente.
+- Se ve un rectángulo negro alrededor del contador. Es la versión anterior: actualiza el archivo y la caché de la fuente. Comprueba también que Fondo de la fuente esté en Transparente.
 
-- El contador está oculto. Suma desde el chat o pulsa Mostrar activo en los ajustes. Es lo normal entre eventos. Comprueba también Segundos en pantalla y que la fuente esté visible en la escena.
+- El contador está oculto. Suma desde el chat o pulsa Mostrar activo en los ajustes. Es lo normal entre eventos. Comprueba también el tiempo en pantalla y que la fuente esté visible en la escena.
 
 - No suma. Espera al final del cooldown y revisa que exista un contador activo. El bloqueo es global aunque cambies de contador.
 
