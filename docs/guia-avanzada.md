@@ -10,7 +10,7 @@ Nada de esto hace falta para usar el contador en directo. Todo está en los ajus
 - Puedes cambiar el nombre, el emoji, el valor, la espera entre sumas, la meta y el comando.
 - Con espera 0 se puede sumar sin parar. Con meta 0 no se ve la barra de progreso.
 - `!resumen`, `!nuevapeli`, `!recuperarpeli` y `!tema` están reservados: ningún contador puede usarlos.
-- Para dejar de usar un contador sin borrarlo, desmárcalo en **Contadores que vas a usar**.
+- Para dejar de usar un contador sin borrarlo, desmárcalo en **Contadores que vas a usar**. Los que crees tú salen en el grupo **Propios del canal**.
 
 ## Manejarlo sin chat
 
@@ -32,7 +32,7 @@ En Avanzado cada contador tiene botones **+1**, **−** y **Mostrar**. También 
 
 - **Exportar JSON** muestra una copia de todo para descargarla o copiarla. Si el botón de copiar no funciona en OBS, usa Ctrl + C.
 - **Importar preset** carga un archivo y **Pegar preset JSON** permite pegar el texto. Los dos reemplazan lo que tengas y piden confirmación.
-- El botón **Cargar… de cine y series** vuelve a los contadores de serie. También están como archivo en la carpeta [extras](../extras).
+- El botón **Cargar los de serie** cambia tus contadores por los 22 de la guía y pone todo a cero. También están en [un archivo](../extras/preset-cine-series.json).
 
 Los datos se guardan dentro de OBS, en ese ordenador. Si abres `index.html` en Chrome verás un contador distinto, con sus propios números. Si mueves el archivo de carpeta, haz antes una copia con Exportar JSON.
 

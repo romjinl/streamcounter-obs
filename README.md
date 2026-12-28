@@ -8,6 +8,7 @@ Un contador para ver películas en Twitch: muertes, sustos, besos y lo que quier
 
 - [Instalar](#instalar-una-sola-vez)
 - [Usarlo en directo](#usarlo-en-directo)
+- [Los contadores](#los-contadores)
 - [Actualizar](#actualizar)
 - [Si algo falla](#si-algo-falla)
 
@@ -42,7 +43,7 @@ Todo se hace desde el chat. Solo hace caso al streamer y a los moderadores.
 | `!recuperarpeli` | Devuelve los números de la película anterior |
 | `!tema` | Cambia el color del contador |
 
-Cada contador tiene su comando, por ejemplo `!susto` o `!beso`. Los ves todos en los ajustes, en **Contadores que vas a usar**. Más detalles en [comandos del chat](docs/comandos.md).
+Cada contador tiene su comando, por ejemplo `!susto` o `!beso`. Aquí está la [lista completa](#los-contadores).
 
 **Al acabar la película:** primero `!resumen` y después `!nuevapeli`.
 
@@ -52,13 +53,55 @@ Cada contador tiene su propia espera de unos segundos, para que dos moderadores 
 
 ### Cambiar el aspecto
 
-Clic derecho en la fuente → **Interactuar** → clic dentro. Todo se cambia con el ratón: el tema, si se ve la tarjeta de fondo y cuánto tiempo se queda en pantalla. Más abajo eliges qué contadores usas.
+Clic derecho en la fuente → **Interactuar** → clic dentro. Todo se cambia con el ratón: el tema, si se ve la tarjeta de fondo y cuánto tiempo se queda en pantalla. Más abajo eliges qué grupos de contadores usas.
 
 ![Ajustes de aspecto](docs/img/ajustes.png)
 
+## Los contadores
+
+Son 22, en cuatro grupos. En los ajustes, un clic en el nombre del grupo lo activa o lo quita entero, según la película.
+
+**Básicos**
+
+- 💀 Muerte: `!muerte`
+- 😱 Susto: `!susto`
+- 🤦 Decisión estúpida: `!estupida`
+- 💋 Beso: `!beso`
+- 😭 Alguien llora: `!llanto`
+- 🔀 Giro de guion: `!giro`
+
+**Terror**
+
+- 📵 No hay cobertura: `!sinred`
+- 🏃 Se cae huyendo: `!caida`
+- 🐈 Gato falso susto: `!gato`
+- 💡 Se va la luz: `!apagon`
+- 🚪 Puerta que se abre sola: `!puerta`
+- 👹 Aparece el monstruo: `!monstruo`
+
+**Acción**
+
+- 🔫 Disparo: `!disparo`
+- 💥 Explosión: `!explosion`
+- 🥊 Pelea: `!pelea`
+- 🚗 Persecución: `!persecucion`
+- 🙃 Plan que sale mal: `!planfallido`
+
+**Drama**
+
+- ❤️ Declaración de amor: `!amor`
+- 💔 Ruptura: `!ruptura`
+- 🗡️ Traición: `!traicion`
+- 🤥 Mentira: `!mentira`
+- ⏪ Flashback: `!flashback`
+
+**Bromas del canal**
+
+- Faltan tres, que elegirá el canal.
+
 ## Actualizar
 
-Tus contadores y ajustes se conservan.
+Tus contadores, números y ajustes se conservan. Si vienes de la lista antigua de 30, los que ya no se usan pasan al grupo **Antiguos**, desmarcados si estaban a cero; márcalos si quieres seguir con alguno.
 
 1. Descarga otra vez [index.html](https://github.com/romjinl/streamcounter-obs/blob/main/index.html).
 2. Guárdalo encima del anterior, en la misma carpeta y con el mismo nombre. Si se llama `index (1).html` o `index.html.txt`, cámbiale el nombre a `index.html`.

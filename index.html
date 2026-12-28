@@ -18,7 +18,7 @@ textarea{width:100%;min-height:90px;resize:vertical;background:#0d0f18;color:#ee
 .choices{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}.choices button{padding:9px 13px;font-size:13px}.choices button[aria-pressed=true]{background:#b4a1ff;color:#171125;font-weight:750}
 .stepper{display:flex;gap:6px}.stepper input{flex:1;text-align:center;appearance:textfield;-moz-appearance:textfield}.stepper input::-webkit-inner-spin-button{display:none}.stepper button{flex:none;width:44px;padding:0;font-size:18px}
 .emojis{display:flex;flex-wrap:wrap;gap:4px}.emojis button{padding:5px 8px;font-size:19px;line-height:1.2}
-.picker{display:grid;gap:8px;margin:14px 0}.pick{display:flex;align-items:center;gap:9px;font-size:13px}#advanced>summary{margin:0}#advanced[open]>summary{margin-bottom:14px}
+.picker{display:grid;gap:18px;margin:14px 0}.pick-group{display:grid;gap:9px;justify-items:start}.pick-group>button{padding:9px 13px;font-size:13px}.pick-group>button[aria-pressed=true]{background:#b4a1ff;color:#171125;font-weight:750}.pick-group>button[aria-pressed=mixed]{border-color:#b4a1ff}.pick-list{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;width:100%}.pick code{color:var(--muted)}.pick{display:flex;align-items:center;gap:9px;font-size:13px}#advanced>summary{margin:0}#advanced[open]>summary{margin-bottom:14px}
 .obs-mode:not(.panel-open){overflow:hidden;cursor:pointer}.obs-mode:not(.panel-open) .toast{display:none}
 .overlay.card-soft{box-shadow:none}.overlay.card-soft::before{opacity:.5}
 .overlay.card-none{border-color:transparent;box-shadow:none}.overlay.card-none::before{display:none}
@@ -64,219 +64,46 @@ const SUMMARY_MS=20000;
 const THEMES={violet:'Violet',cyan:'Cyan',minimal:'Minimal',amber:'Amber'};
 // Spanish names accepted in chat, without accents.
 const THEME_ALIASES={violeta:'violet',morado:'violet',cian:'cyan',azul:'cyan',minimo:'minimal',blanco:'minimal',ambar:'amber',amarillo:'amber'};
-const CINEMA_COUNTERS = [
-  [
-    "Muerte",
-    "💀",
-    "!muerte",
-    15,
-    10
+const COUNTER_GROUPS={
+  'Básicos':[
+    ['terror_1','Muerte','💀','!muerte',15,10],
+    ['terror_2','Susto','😱','!susto',10,8],
+    ['terror_3','Decisión estúpida','🤦','!estupida',15,5],
+    ['cine_7','Beso','💋','!beso',10,0],
+    ['cine_10','Alguien llora','😭','!llanto',10,0],
+    ['cine_12','Giro de guion','🔀','!giro',20,0]
   ],
-  [
-    "Susto / Jumpscare",
-    "😱",
-    "!susto",
-    10,
-    8
+  'Terror':[
+    ['terror_4','No hay cobertura','📵','!sinred',20,0],
+    ['terror_5','Se cae huyendo','🏃','!caida',15,0],
+    ['terror_6','Gato falso susto','🐈','!gato',20,3],
+    ['cine_18','Se va la luz','💡','!apagon',15,0],
+    ['cine_19','Puerta que se abre sola','🚪','!puerta',15,0],
+    ['cine_21','Aparece el monstruo','👹','!monstruo',15,0]
   ],
-  [
-    "Decisión estúpida",
-    "🤦",
-    "!estupida",
-    15,
-    5
+  'Acción':[
+    ['cine_24','Disparo','🔫','!disparo',10,0],
+    ['cine_25','Explosión','💥','!explosion',15,0],
+    ['cine_23','Pelea','🥊','!pelea',15,0],
+    ['cine_26','Persecución','🚗','!persecucion',15,0],
+    ['cine_30','Plan que sale mal','🙃','!planfallido',15,0]
   ],
-  [
-    "No hay cobertura",
-    "📵",
-    "!sinred",
-    20,
-    0
-  ],
-  [
-    "Se cae huyendo",
-    "🏃",
-    "!caida",
-    15,
-    0
-  ],
-  [
-    "Gato falso susto",
-    "🐈",
-    "!gato",
-    20,
-    3
-  ],
-  [
-    "Beso",
-    "💋",
-    "!beso",
-    10,
-    0
-  ],
-  [
-    "Declaración de amor",
-    "❤️",
-    "!amor",
-    15,
-    0
-  ],
-  [
-    "Ruptura sentimental",
-    "💔",
-    "!ruptura",
-    15,
-    0
-  ],
-  [
-    "Alguien llora",
-    "😭",
-    "!llanto",
-    10,
-    0
-  ],
-  [
-    "Mentira evidente",
-    "🤥",
-    "!mentira",
-    10,
-    0
-  ],
-  [
-    "Giro de guion",
-    "🔀",
-    "!giro",
-    20,
-    0
-  ],
-  [
-    "Traición",
-    "🗡️",
-    "!traicion",
-    15,
-    0
-  ],
-  [
-    "Secreto revelado",
-    "🤫",
-    "!secreto",
-    15,
-    0
-  ],
-  [
-    "Flashback",
-    "⏪",
-    "!flashback",
-    15,
-    0
-  ],
-  [
-    "Sueño o pesadilla",
-    "💤",
-    "!sueno",
-    15,
-    0
-  ],
-  [
-    "Llamada interrumpida",
-    "☎️",
-    "!llamada",
-    10,
-    0
-  ],
-  [
-    "Se va la luz",
-    "💡",
-    "!apagon",
-    15,
-    0
-  ],
-  [
-    "Puerta que se abre sola",
-    "🚪",
-    "!puerta",
-    15,
-    0
-  ],
-  [
-    "Aparece un fantasma",
-    "👻",
-    "!fantasma",
-    15,
-    0
-  ],
-  [
-    "Aparece un monstruo",
-    "👹",
-    "!monstruo",
-    15,
-    0
-  ],
-  [
-    "Ataque zombi",
-    "🧟",
-    "!zombi",
-    15,
-    0
-  ],
-  [
-    "Pelea",
-    "🥊",
-    "!pelea",
-    15,
-    0
-  ],
-  [
-    "Disparo",
-    "🔫",
-    "!disparo",
-    10,
-    0
-  ],
-  [
-    "Explosión",
-    "💥",
-    "!explosion",
-    15,
-    0
-  ],
-  [
-    "Persecución en coche",
-    "🚗",
-    "!persecucion",
-    15,
-    0
-  ],
-  [
-    "Llega la policía",
-    "🚓",
-    "!policia",
-    15,
-    0
-  ],
-  [
-    "Brindis",
-    "🥂",
-    "!brindis",
-    10,
-    0
-  ],
-  [
-    "Pista descubierta",
-    "🔎",
-    "!pista",
-    15,
-    0
-  ],
-  [
-    "Plan que sale mal",
-    "🙃",
-    "!planfallido",
-    15,
-    0
+  'Drama':[
+    ['cine_8','Declaración de amor','❤️','!amor',15,0],
+    ['cine_9','Ruptura','💔','!ruptura',15,0],
+    ['cine_13','Traición','🗡️','!traicion',15,0],
+    ['cine_11','Mentira','🤥','!mentira',10,0],
+    ['cine_15','Flashback','⏪','!flashback',15,0]
   ]
-];
-const initial = {counters:CINEMA_COUNTERS.map((v,i)=>({id:i<6?'terror_'+(i+1):'cine_'+(i+1),name:v[0],emoji:v[1],command:v[2],cooldown:v[3],goal:v[4],count:0,lastHitAt:0})),activeWidgetId:'terror_1',settings:{theme:'violet',obsBg:'transparent',cardBg:'solid',autoHideSec:8,twitchChannel:'',twitchAutoShow:true},history:[],undoStack:[],previous:null};
+};
+const CINEMA_COUNTERS=Object.values(COUNTER_GROUPS).flat();
+const GROUP_BY_ID=Object.fromEntries(Object.entries(COUNTER_GROUPS).flatMap(([name,list])=>list.map(v=>[v[0],name])));
+// Counters of the first list of 30 that are no longer included, and default names that changed.
+const PRESET_VERSION=2;
+const RETIRED={cine_14:'Secreto revelado',cine_16:'Sueño o pesadilla',cine_17:'Llamada interrumpida',cine_20:'Aparece un fantasma',cine_22:'Ataque zombi',cine_27:'Llega la policía',cine_28:'Brindis',cine_29:'Pista descubierta'};
+const RENAMED={terror_2:['Susto / Jumpscare','Susto'],cine_21:['Aparece un monstruo','Aparece el monstruo'],cine_26:['Persecución en coche','Persecución'],cine_9:['Ruptura sentimental','Ruptura'],cine_11:['Mentira evidente','Mentira']};
+const COMMAND_ALIASES={'!fantasma':'!monstruo','!zombi':'!monstruo'};
+const initial = {counters:CINEMA_COUNTERS.map(([id,name,emoji,command,cooldown,goal])=>({id,name,emoji,command,cooldown,goal,count:0,lastHitAt:0})),activeWidgetId:'terror_1',settings:{theme:'violet',obsBg:'transparent',cardBg:'solid',autoHideSec:8,twitchChannel:'',twitchAutoShow:true},history:[],undoStack:[],previous:null,presetVersion:PRESET_VERSION};
 const clone = value => JSON.parse(JSON.stringify(value));
 const number = (value,min,max,fallback=0) => Number.isFinite(Number(value)) ? Math.min(max,Math.max(min,Math.floor(Number(value)))) : fallback;
 const text = (value,max=80) => typeof value === 'string' ? value.replace(/[\u0000-\u001f\u007f]/g,'').slice(0,max) : '';
@@ -302,7 +129,7 @@ function sanitize(raw) {
   const previous=past?{counts:Object.fromEntries(Object.entries(counts).filter(([id])=>ids.has(id)).map(([id,v])=>[id,number(v,0,999999999)])),history:cleanHistory(past.history),undoStack:cleanUndo(past.undoStack)}:null;
   // Shortcuts and the global cooldown are gone, but Firebase rules already published still require
   // hotkeys, cooldownUntil and lastIncrementAt, and accept a write that leaves the last two unchanged.
-  return {counters,activeWidgetId:ids.has(raw.activeWidgetId)?raw.activeWidgetId:null,settings:{theme:Object.hasOwn(THEMES,cfg.theme)?cfg.theme:'violet',obsBg:['transparent','chroma','dark'].includes(cfg.obsBg)?cfg.obsBg:'transparent',cardBg:['solid','soft','none'].includes(cfg.cardBg)?cfg.cardBg:'solid',autoHideSec:number(cfg.autoHideSec,0,3600,8),twitchChannel:text(cfg.twitchChannel,25).replace(/[^a-zA-Z0-9_]/g,'').toLowerCase(),twitchAutoShow:cfg.twitchAutoShow!==false,twitchAuto:cfg.twitchAuto!==false},hotkeys:{removed:true},history,undoStack,previous,cooldownUntil:number(raw.cooldownUntil,0,8640000000000000),lastIncrementAt:number(raw.lastIncrementAt,0,8640000000000000),shownAt:number(raw.shownAt,0,8640000000000000),summaryUntil:number(raw.summaryUntil,0,8640000000000000),revision:number(raw.revision,0,Number.MAX_SAFE_INTEGER),writer:text(raw.writer,80),actionId:text(raw.actionId,100),lastEvent:raw.lastEvent && validId(raw.lastEvent.counterId)?{id:text(raw.lastEvent.id,100),counterId:raw.lastEvent.counterId,delta:number(raw.lastEvent.delta,-1,1),celebrate:raw.lastEvent.celebrate===true}:null};
+  return {counters,activeWidgetId:ids.has(raw.activeWidgetId)?raw.activeWidgetId:null,settings:{theme:Object.hasOwn(THEMES,cfg.theme)?cfg.theme:'violet',obsBg:['transparent','chroma','dark'].includes(cfg.obsBg)?cfg.obsBg:'transparent',cardBg:['solid','soft','none'].includes(cfg.cardBg)?cfg.cardBg:'solid',autoHideSec:number(cfg.autoHideSec,0,3600,8),twitchChannel:text(cfg.twitchChannel,25).replace(/[^a-zA-Z0-9_]/g,'').toLowerCase(),twitchAutoShow:cfg.twitchAutoShow!==false,twitchAuto:cfg.twitchAuto!==false},hotkeys:{removed:true},presetVersion:number(raw.presetVersion,0,1000),history,undoStack,previous,cooldownUntil:number(raw.cooldownUntil,0,8640000000000000),lastIncrementAt:number(raw.lastIncrementAt,0,8640000000000000),shownAt:number(raw.shownAt,0,8640000000000000),summaryUntil:number(raw.summaryUntil,0,8640000000000000),revision:number(raw.revision,0,Number.MAX_SAFE_INTEGER),writer:text(raw.writer,80),actionId:text(raw.actionId,100),lastEvent:raw.lastEvent && validId(raw.lastEvent.counterId)?{id:text(raw.lastEvent.id,100),counterId:raw.lastEvent.counterId,delta:number(raw.lastEvent.delta,-1,1),celebrate:raw.lastEvent.celebrate===true}:null};
 }
 let state=sanitize(initial),channel=null,cloud=null,cloudMode=false,cloudBusy=false,offset=0,editId=null,lastWidget='',lastEvent='',toastTimer=0,disposed=false;
 let saveFailure=false;
@@ -310,8 +137,20 @@ let ticker=0;
 function toast(message){$('toast').textContent=message;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,5000);}
 function readLocal(){try{const value=localStorage.getItem(STATE_KEY);return value?sanitize(JSON.parse(value)):null;}catch{return null;}}
 state=readLocal()||state;
+// Sessions saved with the first list keep every counter and number. Retired counters at zero are only switched off.
+function migratePreset(value){
+  if(value.presetVersion>=PRESET_VERSION)return false;
+  for(const c of value.counters){
+    if(RETIRED[c.id]===c.name&&c.count===0)c.enabled=false;
+    if(RENAMED[c.id]?.[0]===c.name)c.name=RENAMED[c.id][1];
+  }
+  if(!value.counters.find(c=>c.id===value.activeWidgetId)?.enabled)value.activeWidgetId=null;
+  value.presetVersion=PRESET_VERSION;value.revision++;
+  return true;
+}
 function now(){return Date.now()+offset;}
 function persist(){try{localStorage.setItem(STATE_KEY,JSON.stringify(state));}catch{if(!saveFailure){saveFailure=true;toast('Almacenamiento no disponible. Exporta el preset para conservar la sesión.');}}}
+if(migratePreset(state))persist();
 function applyState(next,broadcast=false){state=sanitize(next);persist();render();if(broadcast)channel?.postMessage({type:'state',state});}
 let confirmationResolve=null;
 function askConfirmation(message){
@@ -385,7 +224,10 @@ function reduce(current,action,stamp){
   else if(action.type==='undo'){
     const u=next.undoStack.pop();if(!u)return null;const target=next.counters.find(item=>item.id===u.counterId);if(!target)return null;
     target.count=u.prevCount;next.activeWidgetId=u.prevActiveWidgetId;next.shownAt=stamp;next.history=next.history.filter(h=>h.id!==u.historyId);next.lastEvent=null;
-  }else if(action.type==='enable'){if(!c)return null;c.enabled=action.enabled;if(!c.enabled&&next.activeWidgetId===c.id)next.activeWidgetId=null;}
+  }else if(action.type==='enable'){
+    for(const item of next.counters)if(action.ids.includes(item.id))item.enabled=action.enabled;
+    if(!next.counters.find(item=>item.id===next.activeWidgetId)?.enabled)next.activeWidgetId=null;
+  }
   else if(action.type==='settings'){Object.assign(next.settings,action.patch);}
   else if(action.type==='theme'){
     const names=Object.keys(THEMES),theme=action.theme||names[(names.indexOf(next.settings.theme)+1)%names.length];
@@ -409,7 +251,7 @@ function reduce(current,action,stamp){
     next.counters.forEach(item=>{item.count=target.counts[item.id]||0;item.lastHitAt=0;});
     next.history=target.history;next.undoStack=target.undoStack;next.lastEvent=null;next.shownAt=stamp;next.summaryUntil=0;
   }
-  else if(action.type==='import'){const imported=sanitize(action.value);Object.assign(next,imported);next.cooldownUntil=current.cooldownUntil;next.lastIncrementAt=current.lastIncrementAt;next.summaryUntil=0;next.shownAt=stamp;next.lastEvent=null;}
+  else if(action.type==='import'){const imported=sanitize(action.value);Object.assign(next,imported);next.cooldownUntil=current.cooldownUntil;next.lastIncrementAt=current.lastIncrementAt;next.summaryUntil=0;next.presetVersion=PRESET_VERSION;next.shownAt=stamp;next.lastEvent=null;}
   else return null;
   next.history=next.history.slice(-200);next.undoStack=next.undoStack.slice(-100);next.revision=current.revision+1;next.writer=CLIENT;next.actionId=action.token;
   return sanitize(next);
@@ -471,7 +313,21 @@ function addStepper(id,step,label){
   minus.setAttribute('aria-label','Bajar '+label);plus.setAttribute('aria-label','Subir '+label);box.append(minus,input,plus);
 }
 const active=()=>state.counters.filter(c=>c.enabled);
-function renderPicker(){const root=$('picker');if(!root)return;const focus=document.activeElement?.dataset.id;root.replaceChildren();for(const c of state.counters){const label=el('label','pick'),box=el('input');box.type='checkbox';box.checked=c.enabled;box.dataset.id=c.id;box.addEventListener('change',()=>dispatch({type:'enable',id:c.id,enabled:box.checked}));label.append(box,el('span','',c.emoji+' '+c.name+' '),el('code','',c.command));root.append(label);if(focus===c.id)box.focus({preventScroll:true});}}
+const groupOf=c=>GROUP_BY_ID[c.id]||(RETIRED[c.id]===c.name?'Antiguos':'Propios del canal');
+function renderPicker(){
+  const root=$('picker');if(!root)return;
+  const focus=document.activeElement?.dataset.id,setEnabled=(ids,enabled)=>dispatch({type:'enable',ids,enabled});
+  root.replaceChildren();
+  for(const name of [...Object.keys(COUNTER_GROUPS),'Propios del canal','Antiguos']){
+    const items=state.counters.filter(c=>groupOf(c)===name);if(!items.length)continue;
+    const on=items.filter(c=>c.enabled).length,all=on===items.length,group=el('div','pick-group'),list=el('div','pick-list');
+    const toggle=button(name+' · '+on+' de '+items.length,()=>setEnabled(items.map(c=>c.id),!all));
+    toggle.dataset.id='group:'+name;toggle.setAttribute('aria-pressed',all?'true':on?'mixed':'false');
+    for(const c of items){const label=el('label','pick'),box=el('input');box.type='checkbox';box.checked=c.enabled;box.dataset.id=c.id;box.addEventListener('change',()=>setEnabled([c.id],box.checked));const words=el('span','',c.emoji+' '+c.name+' ');words.append(el('code','',c.command));label.append(box,words);list.append(label);}
+    group.append(toggle,list);root.append(group);
+  }
+  if(focus)[...root.querySelectorAll('[data-id]')].find(node=>node.dataset.id===focus)?.focus({preventScroll:true});
+}
 function render(){
   const cards=$('cards');cards.replaceChildren();
   for(const c of active()){const card=el('article','card'+(state.activeWidgetId===c.id?' selected':''));const head=el('div','card-head');head.append(el('span','emoji',c.emoji),el('span','counter-name',c.name),button('⚙',()=>openEditor(c.id)));head.lastChild.setAttribute('aria-label','Editar '+c.name);card.append(head,el('div','value',String(c.count)));const controls=el('div','count-controls');controls.append(button('−',()=>dispatch({type:'hit',id:c.id,delta:-1})),button('+1',()=>dispatch({type:'hit',id:c.id,delta:1}),'primary'),button(state.activeWidgetId===c.id?'En OBS':'Mostrar',()=>dispatch({type:'show',id:c.id})));controls.children[0].setAttribute('aria-label','Restar a '+c.name);controls.children[1].setAttribute('aria-label','Sumar a '+c.name);card.append(controls,el('small','',`${c.command||'Sin comando'} · ${c.cooldown}s${c.goal?' · Meta '+c.goal:''}`));const wait=el('small');wait.dataset.wait=c.id;wait.style.minHeight='20px';card.append(wait);cards.append(card);}
@@ -515,11 +371,11 @@ function togglePanel(){document.body.classList.toggle('panel-open');document.act
 function openEditor(id=null){editId=id;const c=state.counters.find(item=>item.id===id)||{name:'',emoji:'🎬',count:0,cooldown:15,goal:0,command:''};for(const [field,key] of [['counterName','name'],['counterEmoji','emoji'],['counterCount','count'],['counterCooldown','cooldown'],['counterGoal','goal'],['counterCommand','command']])$(field).value=c[key];$('deleteCounter').hidden=!id;$('editTitle').textContent=id?'Editar contador':'Nuevo contador';$('editor').showModal();}
 $('editForm').addEventListener('submit',async e=>{e.preventDefault();const id=editId||freshId(),existing=state.counters.find(c=>c.id===id);const counter={id,name:text($('counterName').value.trim()),emoji:text($('counterEmoji').value,24),count:number($('counterCount').value,0,999999999),cooldown:number($('counterCooldown').value,0,3600),goal:number($('counterGoal').value,0,999999999),command:command($('counterCommand').value),lastHitAt:existing?.lastHitAt||0,enabled:existing?.enabled!==false};if(!counter.name)return toast('Introduce un nombre.');if([NEW_FILM,RECOVER_FILM,THEME_COMMAND,SUMMARY_COMMAND].includes(counter.command))return toast('Ese comando está reservado para la película o el tema.');if(state.counters.some(c=>c.id!==id&&c.command&&c.command===counter.command))return toast('El comando ya está asignado.');if(await dispatch({type:'edit',id,counter}))$('editor').close();});
 addStepper('counterCount',1,'valor');addStepper('counterCooldown',5,'espera');addStepper('counterGoal',1,'meta');
-for(const emoji of [...new Set([...CINEMA_COUNTERS.map(v=>v[1]),'🎬','🔥','😂','🩸','🔪','🍿'])])$('emojis').append(button(emoji,()=>{$('counterEmoji').value=emoji;}));
+for(const emoji of [...new Set([...CINEMA_COUNTERS.map(v=>v[2]),'🎬','🔥','😂','🩸','🔪','🍿'])])$('emojis').append(button(emoji,()=>{$('counterEmoji').value=emoji;}));
 $('cancelEdit').onclick=()=>$('editor').close();$('deleteCounter').onclick=async()=>{if(await askConfirmation('¿Eliminar este contador?')&&await dispatch({type:'delete',id:editId}))$('editor').close();};
 $('add').onclick=()=>openEditor();$('hide').onclick=()=>dispatch({type:'hide'});$('undo').onclick=()=>dispatch({type:'undo'});$('show').onclick=()=>dispatch({type:'show',id:state.activeWidgetId||active()[0]?.id});
-const cinemaPresetButton=button('Cargar 30 de cine y series',async()=>{
-  if(await askConfirmation('¿Cargar los 30 contadores? Reemplaza la sesión y los ajustes actuales. Exporta primero si quieres conservarlos.'))dispatch({type:'import',value:clone(initial)});
+const cinemaPresetButton=button('Cargar los de serie',async()=>{
+  if(await askConfirmation('¿Cargar los contadores de serie? Reemplaza tus contadores, la sesión y los ajustes actuales. Exporta primero si quieres conservarlos.'))dispatch({type:'import',value:clone(initial)});
 });
 $('import').before(cinemaPresetButton);
 for(const [id,name] of Object.entries(THEMES)){
@@ -549,7 +405,7 @@ function stopTwitch(){twitchWanted=false;generation++;clearTimeout(retryTimer);c
 function scheduleTwitch(gen){if(gen!==generation||!twitchWanted)return;clearInterval(heartbeat);clearTimeout(retryTimer);const delay=Math.min(60000,1000*2**Math.min(attempt++,6))+Math.random()*1000;twitchStatus('Reintento en '+Math.ceil(delay/1000)+'s');retryTimer=setTimeout(()=>openTwitch(gen),delay);}
 function openTwitch(gen){if(gen!==generation||!twitchWanted)return;twitchStatus('Conectando…');try{socket=new WebSocket('wss://irc-ws.chat.twitch.tv:443');}catch{scheduleTwitch(gen);return;}const ws=socket;
   ws.onopen=()=>{if(gen!==generation)return;lastMessageAt=Date.now();ws.send('CAP REQ :twitch.tv/tags twitch.tv/commands\r\n');ws.send('PASS SCHMOOPIIE\r\n');ws.send('NICK justinfan'+Math.floor(100000+Math.random()*900000)+'\r\n');ws.send('JOIN #'+twitchRoom+'\r\n');clearInterval(heartbeat);heartbeat=setInterval(()=>{if(Date.now()-lastMessageAt>90000){ws.close();return;}if(ws.readyState===1)ws.send('PING :streamcounter\r\n');},25000);};
-  ws.onmessage=e=>{if(gen!==generation||typeof e.data!=='string')return;lastMessageAt=Date.now();for(const line of e.data.split('\r\n')){if(line.startsWith('PING')){ws.send('PONG'+line.slice(4)+'\r\n');continue;}if(line.includes(' 366 ')||line.includes(' JOIN #'+twitchRoom)){attempt=0;twitchStatus('Conectado',true);}if(line.includes(' RECONNECT')){ws.close();continue;}const match=line.match(/^(?:@([^ ]+) )?:[^ ]+ PRIVMSG #([a-zA-Z0-9_]+) :(.+)$/);if(!match||match[2].toLowerCase()!==twitchRoom)continue;const tags=Object.fromEntries((match[1]||'').split(';').map(v=>{const i=v.indexOf('=');return [v.slice(0,i),v.slice(i+1)];}));if(tags.id){if(seenMessages.has(tags.id))continue;seenMessages.add(tags.id);if(seenMessages.size>500)seenMessages.delete(seenMessages.values().next().value);}if(tags.mod!=='1'&&!/(^|,)broadcaster\//.test(tags.badges||''))continue;const [word,arg]=match[3].trim().toLowerCase().split(/\s+/);if(word===NEW_FILM||word===RECOVER_FILM){dispatch({type:word===NEW_FILM?'reset':'recover',source:'twitch'});continue;}if(word===SUMMARY_COMMAND){dispatch({type:'summary',source:'twitch'});continue;}if(word===THEME_COMMAND){const theme=arg&&themeName(arg);if(!arg||theme)dispatch({type:'theme',theme,source:'twitch'});continue;}const counter=active().find(c=>c.command&&c.command===word);if(counter)dispatch({type:'hit',id:counter.id,delta:arg==='-1'?-1:1,source:'twitch'});}};
+  ws.onmessage=e=>{if(gen!==generation||typeof e.data!=='string')return;lastMessageAt=Date.now();for(const line of e.data.split('\r\n')){if(line.startsWith('PING')){ws.send('PONG'+line.slice(4)+'\r\n');continue;}if(line.includes(' 366 ')||line.includes(' JOIN #'+twitchRoom)){attempt=0;twitchStatus('Conectado',true);}if(line.includes(' RECONNECT')){ws.close();continue;}const match=line.match(/^(?:@([^ ]+) )?:[^ ]+ PRIVMSG #([a-zA-Z0-9_]+) :(.+)$/);if(!match||match[2].toLowerCase()!==twitchRoom)continue;const tags=Object.fromEntries((match[1]||'').split(';').map(v=>{const i=v.indexOf('=');return [v.slice(0,i),v.slice(i+1)];}));if(tags.id){if(seenMessages.has(tags.id))continue;seenMessages.add(tags.id);if(seenMessages.size>500)seenMessages.delete(seenMessages.values().next().value);}if(tags.mod!=='1'&&!/(^|,)broadcaster\//.test(tags.badges||''))continue;const [word,arg]=match[3].trim().toLowerCase().split(/\s+/);if(word===NEW_FILM||word===RECOVER_FILM){dispatch({type:word===NEW_FILM?'reset':'recover',source:'twitch'});continue;}if(word===SUMMARY_COMMAND){dispatch({type:'summary',source:'twitch'});continue;}if(word===THEME_COMMAND){const theme=arg&&themeName(arg);if(!arg||theme)dispatch({type:'theme',theme,source:'twitch'});continue;}const byCommand=name=>active().find(c=>c.command&&c.command===name),counter=byCommand(word)||byCommand(COMMAND_ALIASES[word]);if(counter)dispatch({type:'hit',id:counter.id,delta:arg==='-1'?-1:1,source:'twitch'});}};
   ws.onerror=()=>ws.close();ws.onclose=()=>{if(gen===generation)scheduleTwitch(gen);};
 }
 $('connectTwitch').onclick=async()=>{if(isOBS&&cloudMode)return toast('Conecta Twitch desde el panel del streamer.');const name=$('twitchChannel').value.trim().toLowerCase().replace(/^#/,'');if(!/^[a-z0-9_]{1,25}$/.test(name))return toast('Nombre de canal no válido.');if(!await dispatch({type:'settings',patch:{twitchChannel:name,twitchAuto:true}}))return;startTwitch(name);};$('disconnectTwitch').onclick=()=>{stopTwitch();dispatch({type:'settings',patch:{twitchAuto:false}});};
@@ -603,7 +459,7 @@ if(localOBS){
   main.append(advanced); // getElementById only finds attached nodes
   const chat=$('twitchChannel').closest('.box');
   chat.querySelector('.note').textContent='En el chat: !muerte suma y !muerte -1 corrige. Solo el streamer y los moderadores. El canal se vuelve a conectar solo.';
-  simple.append(el('h3','','Contadores que vas a usar'),picker);
+  simple.append(el('h3','','Contadores que vas a usar'),el('p','muted','Haz clic en un grupo para activarlo o quitarlo entero.'),picker);
   // Above the long list of counters, so it is reachable at 600 × 240.
   const look=el('div','box stack');look.append(el('h2','','Aspecto'),$('themeBox'),$('cardBg').parentElement,$('autoHideSec').parentElement);
   main.prepend($('filmBox'),look,chat,simple);
