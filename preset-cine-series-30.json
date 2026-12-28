@@ -305,28 +305,10 @@
   "settings": {
     "theme": "violet",
     "obsBg": "transparent",
+    "cardBg": "solid",
     "autoHideSec": 8,
     "twitchChannel": "",
     "twitchAutoShow": true
-  },
-  "hotkeys": {
-    "togglePanel": "KeyP",
-    "incrementActive": "Space",
-    "decrementActive": "Minus",
-    "hideAll": "KeyH",
-    "undoLast": "Control+KeyZ",
-    "slots": [
-      "Digit1",
-      "Digit2",
-      "Digit3",
-      "Digit4",
-      "Digit5",
-      "Digit6",
-      "Digit7",
-      "Digit8",
-      "Digit9"
-    ],
-    "counterKeys": {}
   },
   "history": [],
   "undoStack": []
